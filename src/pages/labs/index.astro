@@ -15,10 +15,30 @@ type Lab = {
   points?: { lead: string; text: string }[];
   article?: { title: string; href: string };
   wip?: boolean;
+  /** Spans both columns, image beside the text: the headline lab. */
+  featured?: boolean;
+  isNew?: boolean;
 };
 
 // Copy from each lab's own intro screen and the homepage blurbs
 const labs: Lab[] = [
+  {
+    href: "/labs/downhole/",
+    image: "/images/labs/downhole.jpg",
+    alt: "Downhole: the main hall of a walk-through museum of well logging, with exhibit bays, a welcome plan of the building and an introduction board",
+    chip: "3D · WALK-THROUGH MUSEUM",
+    title: "Downhole",
+    kicker: "A museum of well logging",
+    description:
+      "Walk through a museum of well logging in your browser. Logging tools, the rocks they read, cores and drilling fill the main hall; a gamma ray laboratory follows six steps from a decaying nucleus to the spectral log a tool records; and the Hall of Fame remembers the pioneers. Many exhibits open one of the labs below.",
+    points: [
+      { lead: "Walk round it.", text: "Exhibits to inspect, turn and try, each with its story and live controls." },
+      { lead: "Six steps to the gamma ray log.", text: "Where gamma rays come from, what stops them, and how detectors count and sort them." },
+      { lead: "The labs, in context.", text: "Pore, Bore, Probe, Carbonate and Microscope Labs open from their exhibits." },
+    ],
+    featured: true,
+    isNew: true,
+  },
   {
     href: "/labs/carbonate-lab/",
     image: "/images/labs/carbonate-lab.jpg",
@@ -112,7 +132,7 @@ const labs: Lab[] = [
 ];
 ---
 
-<BaseLayout title="Labs - Andy McDonald" description="Interactive explainers for subsurface concepts: rock physics, logging while drilling, logging tools and machine learning on well logs.">
+<BaseLayout title="Labs - Andy McDonald" description="Interactive explainers for subsurface concepts: a walk-through museum of well logging, rock physics, logging while drilling, logging tools and machine learning on well logs.">
   <Navbar slot="nav" />
 
   <section class="section page-head">
@@ -129,13 +149,14 @@ const labs: Lab[] = [
 
   <div class="rd lab-grid">
     {labs.map((lab, index) => (
-      <article class="rd-tile lab-card">
+      <article class:list={["rd-tile", "lab-card", { "lab-card--featured": lab.featured }]}>
         <a class="lab-card-media" href={lab.href} tabindex="-1" aria-hidden="true">
           <img src={lab.image} alt="" width="1200" height="750" loading={index < 2 ? "eager" : "lazy"} />
         </a>
         <div class="lab-card-body">
           <div class="lab-card-tags">
             <span class="rd-chip">{lab.chip}</span>
+            {lab.isNew && <span class="lab-new">New</span>}
             {lab.wip && <span class="lab-wip">Work in progress</span>}
             <span class="lab-views" data-path={lab.href} hidden>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg>
@@ -257,6 +278,7 @@ const labs: Lab[] = [
     }
 
     .lab-wip,
+    .lab-new,
     .lab-views {
       display: inline-flex;
       align-items: center;
@@ -272,6 +294,12 @@ const labs: Lab[] = [
       border: 1px solid rgba(212, 162, 76, 0.45);
       background: rgba(212, 162, 76, 0.1);
       color: var(--accent);
+    }
+
+    .lab-new {
+      border: 1px solid rgba(46, 197, 182, 0.55);
+      background: rgba(46, 197, 182, 0.12);
+      color: #5fd4d0;
     }
 
     .lab-views {
@@ -335,9 +363,41 @@ const labs: Lab[] = [
       padding-top: 0.9rem;
     }
 
+    /* The headline lab: across both columns, the picture beside the text */
+    .lab-card--featured {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 10px;
+      border-color: rgba(212, 162, 76, 0.35);
+      background:
+        radial-gradient(600px 300px at 100% 0%, rgba(46, 197, 182, 0.08), transparent 70%),
+        var(--bg-soft);
+    }
+
+    .lab-card--featured .lab-card-media img {
+      height: 100%;
+      min-height: 320px;
+      aspect-ratio: auto;
+    }
+
+    .lab-card--featured h2 {
+      font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+    }
+
     @media (max-width: 860px) {
       .lab-grid {
         grid-template-columns: 1fr;
+      }
+
+      .lab-card--featured {
+        display: flex;
+      }
+
+      .lab-card--featured .lab-card-media img {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
       }
     }
   </style>
