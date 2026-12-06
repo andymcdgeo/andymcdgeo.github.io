@@ -3,6 +3,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Navbar from "../../components/Navbar.astro";
 import "../../styles/tiles.css";
+import { FEATURES } from "../../features";
 
 type Lab = {
   href: string;
@@ -21,7 +22,7 @@ type Lab = {
 };
 
 // Copy from each lab's own intro screen and the homepage blurbs
-const labs: Lab[] = [
+const allLabs: Lab[] = [
   {
     href: "/labs/downhole/",
     image: "/images/labs/downhole.jpg",
@@ -130,6 +131,9 @@ const labs: Lab[] = [
     ],
   },
 ];
+
+// Downhole's headline card can be switched off in src/features.ts
+const labs = allLabs.filter((lab) => FEATURES.downhole || lab.href !== "/labs/downhole/");
 ---
 
 <BaseLayout title="Labs - Andy McDonald" description="Interactive explainers for subsurface concepts: a walk-through museum of well logging, rock physics, logging while drilling, logging tools and machine learning on well logs.">

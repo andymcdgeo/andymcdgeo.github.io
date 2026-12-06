@@ -910,7 +910,7 @@ a.rd-tile:hover::after {
   height: 100%;
   object-fit: cover;
   object-position: 50% 45%;
-  filter: brightness(0.82);
+  filter: brightness(0.8) saturate(0.95);
   transition: filter 0.3s ease, transform 0.6s ease;
 }
 
@@ -923,7 +923,14 @@ a.rd-feature:hover img {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(10, 12, 15, 0.88) 0%, rgba(10, 12, 15, 0.55) 45%, rgba(10, 12, 15, 0) 75%);
+  /* A deep scrim under the text that clears towards the right, so the words never sit on
+     the busy, bright parts of the picture */
+  background:
+    linear-gradient(90deg, rgba(8, 10, 13, 0.95) 0%, rgba(8, 10, 13, 0.86) 30%, rgba(8, 10, 13, 0.5) 52%, rgba(8, 10, 13, 0) 76%),
+    linear-gradient(0deg, rgba(8, 10, 13, 0.35) 0%, rgba(8, 10, 13, 0) 40%);
+  /* Always on: the shared tile ::after is a hover glow that starts at opacity 0 */
+  opacity: 1;
+  border-radius: inherit;
   pointer-events: none;
 }
 
@@ -932,6 +939,15 @@ a.rd-feature:hover img {
   z-index: 1;
   max-width: 34rem;
   padding: 2.2rem 2.4rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7), 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+
+.rd-feature-body .rd-label {
+  color: #e8bf6e;
+}
+
+.rd-feature-body .rd-btn {
+  text-shadow: none;
 }
 
 .rd-feature-tags {
@@ -953,6 +969,7 @@ a.rd-feature:hover img {
 
 .rd-feature h2 {
   margin: 0.7rem 0 0.6rem;
+  color: #fff;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
   line-height: 1;
   letter-spacing: -0.04em;
@@ -960,7 +977,8 @@ a.rd-feature:hover img {
 
 .rd-feature p {
   margin: 0 0 1.4rem;
-  color: var(--text-2);
+  max-width: 30rem;
+  color: #ece8e1;
   font-size: 1.05rem;
   line-height: 1.55;
 }
@@ -971,7 +989,7 @@ a.rd-feature:hover img {
   }
 
   .rd-feature::after {
-    background: linear-gradient(0deg, rgba(10, 12, 15, 0.92) 0%, rgba(10, 12, 15, 0.6) 55%, rgba(10, 12, 15, 0.1) 100%);
+    background: linear-gradient(0deg, rgba(8, 10, 13, 0.96) 0%, rgba(8, 10, 13, 0.78) 55%, rgba(8, 10, 13, 0.25) 100%);
   }
 
   .rd-feature-body {

@@ -6,6 +6,7 @@ import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
 import { XMLParser } from "fast-xml-parser";
 import "../styles/tiles.css";
+import { FEATURES } from "../features";
 import WritingImage from "../components/WritingImage.astro";
 import { getAllWriting } from "../utils/writing";
 import heroMe from "../assets/images/hero-me.png";
@@ -177,7 +178,8 @@ try {
         </a>
       </section>
 
-      <!-- Feature banner: Downhole -->
+      <!-- Feature banner: Downhole (switch in src/features.ts) -->
+      {FEATURES.downhole && (
       <a class="rd-tile rd-feature" href="/labs/downhole/">
         <img src="/images/labs/downhole-banner.jpg" alt="Downhole: the gamma ray laboratory, a row of numbered exhibit bays with screens, lecterns and glowing edge lights" width="2400" height="900" loading="eager" />
         <div class="rd-feature-body">
@@ -193,6 +195,7 @@ try {
           <span class="rd-btn rd-btn--primary">Step inside →</span>
         </div>
       </a>
+      )}
 
       <!-- Labs -->
       <section class="rd-section" id="labs">
