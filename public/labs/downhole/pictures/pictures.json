@@ -1,0 +1,149 @@
+{
+  "atlas": "pictures/pictures_atlas.jpg",
+  "aspect": 1.3333333333333333,
+  "items": [
+    {
+      "wall": "north",
+      "along": -11.5,
+      "title": "Living reef, Flynn Reef, Great Barrier Reef",
+      "caption": "Corals and calcareous algae build a rigid framework at a platform's edge. Buried, reef rock becomes boundstone, often with large, irregular pores.",
+      "credit": "Photo: Toby Hudson, CC BY-SA 3.0, via Wikimedia Commons",
+      "cell": [
+        0,
+        0,
+        0.25,
+        0.3333333333333333
+      ]
+    },
+    {
+      "wall": "east",
+      "along": -3.4,
+      "title": "Living stromatolites, Shark Bay, Western Australia",
+      "caption": "Mats of microbes trap sediment and grow layer by layer in very salty water. Laminated build-ups like these are among the oldest fossils, over 3 billion years old.",
+      "credit": "Photo: Paul Harrison, CC BY-SA 3.0, via Wikimedia Commons",
+      "cell": [
+        0.25,
+        0,
+        0.5,
+        0.3333333333333333
+      ]
+    },
+    {
+      "wall": "north",
+      "along": 14.3,
+      "title": "Oolitic limestone, Salem Limestone, Indiana",
+      "caption": "Ooids are sand grains coated in concentric layers of calcium carbonate, formed in warm, agitated shallow water. Packed together they make a grainstone, a classic reservoir rock.",
+      "credit": "Photo: James St. John, CC BY-SA 4.0, via Wikimedia Commons",
+      "cell": [
+        0.5,
+        0,
+        0.75,
+        0.3333333333333333
+      ]
+    },
+    {
+      "wall": "north",
+      "along": 18,
+      "title": "Dolomitised ooid grainstone, half stained (thin section)",
+      "caption": "One half is stained with alizarin red, which turns calcite pink and leaves dolomite unstained, so the change of mineral shows. Dolomitisation can create or destroy porosity.",
+      "credit": "Photo: Michael C. Rygel, CC BY-SA 4.0, via Wikimedia Commons",
+      "cell": [
+        0.75,
+        0,
+        1,
+        0.3333333333333333
+      ]
+    },
+    {
+      "wall": "south",
+      "along": -18.2,
+      "title": "Sandstone thin sections: blue epoxy fills the pores",
+      "caption": "Blue-dyed resin is forced into the rock before it is cut, so every pore shows blue. The share of blue is the porosity that density and neutron logs set out to measure.",
+      "credit": "USGS Digital Data Series DDS-33, public domain",
+      "cell": [
+        0,
+        0.3333333333333333,
+        0.25,
+        0.6666666666666666
+      ]
+    },
+    {
+      "wall": "south",
+      "along": -10.5,
+      "title": "Oil-stained sandstone in thin section",
+      "caption": "Brown oil coats the grains and fills the pores. Oil does not conduct electricity, so a bed like this reads high on a resistivity log.",
+      "credit": "USGS Digital Data Series DDS-33, public domain",
+      "cell": [
+        0.25,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666
+      ]
+    },
+    {
+      "wall": "south",
+      "along": -3.5,
+      "title": "Ooids under the microscope; blue is pore space",
+      "caption": "Rounded ooids with blue resin in the pores between them. Where cement has not filled these spaces, the rock keeps much of its original porosity.",
+      "credit": "Photo: Michael C. Rygel, CC BY-SA 4.0, via Wikimedia Commons",
+      "cell": [
+        0.5,
+        0.3333333333333333,
+        0.75,
+        0.6666666666666666
+      ]
+    },
+    {
+      "wall": "south",
+      "along": 3.5,
+      "title": "Kaolinite booklets and illite-smectite in a pore (SEM)",
+      "caption": "Clay minerals grown in a pore, seen with a scanning electron microscope. They hold bound water and narrow the pore throats, and their thorium and potassium raise the gamma ray reading.",
+      "credit": "USGS, public domain",
+      "cell": [
+        0.75,
+        0.3333333333333333,
+        1,
+        0.6666666666666666
+      ]
+    },
+    {
+      "wall": "south",
+      "along": 18,
+      "title": "Skeletal grainstone (thin section)",
+      "caption": "A sand of shell and skeletal fragments, cemented after burial. The kinds of grain tell geologists where on the platform the sediment formed.",
+      "credit": "Photo: Michael C. Rygel, CC BY-SA 4.0, via Wikimedia Commons",
+      "cell": [
+        0,
+        0.6666666666666666,
+        0.25,
+        1
+      ]
+    },
+    {
+      "wall": "west",
+      "along": 5.5,
+      "title": "Staghorn coral thicket, Looe Key reef, Florida",
+      "caption": "Fast-growing branching corals in shallow, clear water behind the reef crest. Broken by storms, their branches pile up as coral rubble.",
+      "credit": "Photo: Lauren Toth, USGS, public domain",
+      "cell": [
+        0.25,
+        0.6666666666666666,
+        0.5,
+        1
+      ]
+    },
+    {
+      "wall": "west",
+      "along": -4.6,
+      "title": "Coralline algae encrusting reef rock, Rose Atoll",
+      "caption": "Red algae build hard pink crusts of calcium carbonate that bind loose reef debris together. On many reefs they matter as much as corals in building the rock.",
+      "credit": "Photo: Greg McFall, NOAA, public domain",
+      "cell": [
+        0.5,
+        0.6666666666666666,
+        0.75,
+        1
+      ]
+    }
+  ]
+}

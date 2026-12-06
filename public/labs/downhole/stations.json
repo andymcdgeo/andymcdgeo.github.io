@@ -1,0 +1,426 @@
+{
+  "stations": [
+    {
+      "id": "gamma",
+      "tool": "gamma",
+      "name": "Gamma ray tool",
+      "status": "coming-soon",
+      "position": [
+        -14,
+        0,
+        -8
+      ],
+      "rotationY": 0,
+      "caption": "A gamma ray tool, cut away: a scintillation crystal flashes when a natural gamma ray from the rock is absorbed in it, and a photomultiplier turns each flash into a pulse to count. No source: the rock is the source. Open the Probe Lab and choose this tool to see it log.",
+      "effect": "gamma-exhibit",
+      "zone": "tools",
+      "lab": "probe"
+    },
+    {
+      "id": "neutron",
+      "tool": "neutron",
+      "name": "Neutron tool",
+      "status": "coming-soon",
+      "position": [
+        -7,
+        0,
+        -8
+      ],
+      "rotationY": 0,
+      "caption": "A neutron tool, cut away: a fast-neutron source and near and far helium-3 detectors. Hydrogen slows the neutrons, so they are captured near the source, and the near/far count ratio gives porosity. Replica source; spacings are teaching values. Open the Probe Lab and choose this tool to see it log.",
+      "effect": "neutron-exhibit",
+      "zone": "tools",
+      "lab": "probe"
+    },
+    {
+      "id": "density",
+      "tool": "density",
+      "name": "Density tool",
+      "effect": "density",
+      "position": [
+        0,
+        0,
+        -8
+      ],
+      "rotationY": 0,
+      "caption": "A caesium-137 source sends 662 keV gamma rays into the rock. Fewer reach the detectors when there are more electrons in the way, so the count rates give bulk density.",
+      "lab": "probe",
+      "trigger": {
+        "size": [
+          3.2,
+          2.5,
+          2.4
+        ],
+        "offset": [
+          0,
+          1.25,
+          2.1
+        ]
+      },
+      "zone": "tools"
+    },
+    {
+      "id": "resistivity",
+      "tool": "resistivity",
+      "name": "Resistivity tool",
+      "status": "coming-soon",
+      "position": [
+        7,
+        0,
+        -8
+      ],
+      "rotationY": 0,
+      "caption": "An induction resistivity tool: a transmitter coil induces rings of eddy current in the rock, and receiver coils pick up their field, which is stronger the more conductive the rock. Coil positions are illustrative. Open the Probe Lab and choose this tool to see it log.",
+      "effect": "resistivity-exhibit",
+      "zone": "tools",
+      "lab": "probe"
+    },
+    {
+      "id": "acoustic",
+      "tool": "acoustic",
+      "name": "Acoustic tool",
+      "status": "coming-soon",
+      "position": [
+        13,
+        0,
+        -8
+      ],
+      "rotationY": 0,
+      "caption": "An acoustic (sonic) tool: a transmitter, an isolator and eight receivers 6 in apart. The time a sound wave takes to cross the receivers gives the rock's slowness, compressional first, then shear. Open the Probe Lab and choose this tool to see it log.",
+      "effect": "acoustic-exhibit",
+      "zone": "tools",
+      "lab": "probe"
+    },
+    {
+      "id": "carbonate",
+      "tool": "carbonate",
+      "name": "Carbonate Lab",
+      "status": "coming-soon",
+      "position": [
+        -15,
+        0,
+        6
+      ],
+      "rotationY": 180,
+      "caption": "A carbonate platform, from the deep basin across the reef rim and lagoon to the tidal flats and the sabkha (salt flat). A conceptual model, not to scale.",
+      "zone": "geology",
+      "effect": "carbonate-exhibit",
+      "lab": "carbonate"
+    },
+    {
+      "id": "pore",
+      "tool": "pore",
+      "name": "Pore Lab",
+      "position": [
+        -8,
+        0,
+        6
+      ],
+      "rotationY": 180,
+      "caption": "A sandstone, magnified: quartz grains with the pore space between them. Open the Pore Lab to change the rock and see porosity, saturation and permeability respond.",
+      "lab": "pore",
+      "effect": "pore-exhibit",
+      "zone": "geology"
+    },
+    {
+      "id": "microscope",
+      "tool": "microscope",
+      "name": "Microscope Lab",
+      "status": "coming-soon",
+      "effect": "microscope-exhibit",
+      "zone": "geology",
+      "position": [
+        -2,
+        0,
+        6
+      ],
+      "rotationY": 180,
+      "caption": "A petrographic microscope: polarised light shows the minerals in a slice of rock 30 µm thick.",
+      "lab": "microscope"
+    },
+    {
+      "id": "core-bench",
+      "tool": "corebench",
+      "name": "Core bench",
+      "status": "coming-soon",
+      "position": [
+        4,
+        0,
+        6
+      ],
+      "rotationY": 180,
+      "caption": "A core bench: nine metres of slabbed core in three boxes, from shale through oil-stained sandstone to limestone, with depth markers, a magnifier lamp and two core plugs. Illustrative: an imagined well.",
+      "effect": "core-bench-exhibit",
+      "zone": "core"
+    },
+    {
+      "id": "core-store",
+      "tool": "corestore",
+      "name": "Core store",
+      "status": "coming-soon",
+      "position": [
+        10.5,
+        0,
+        6
+      ],
+      "rotationY": 180,
+      "caption": "A core store: steel racking with core boxes in depth order, each labelled with its well, box number and depth range. Illustrative: imagined wells and depths.",
+      "effect": "core-store-exhibit",
+      "zone": "core"
+    },
+    {
+      "id": "bore",
+      "tool": "bore",
+      "name": "Bore Lab",
+      "status": "coming-soon",
+      "position": [
+        16.5,
+        0,
+        0
+      ],
+      "rotationY": -90,
+      "caption": "Logging while drilling: the sensors trail the bit, so each curve stops short of it. Sensor offsets follow the Bore Lab (gamma ray 8 m, resistivity 10 m, density-neutron 22 m behind the bit), drawn to scale on a 380 m section of the well.",
+      "zone": "drilling",
+      "effect": "bore-exhibit",
+      "lab": "bore"
+    },
+    {
+      "id": "scintillator",
+      "tool": "scintillator",
+      "name": "Scintillation counter",
+      "status": "open",
+      "position": [
+        28.4,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "caption": "A scintillation counter, cut away: a gamma ray that hits a sodium iodide crystal makes a flash of light in proportion to the energy it leaves there. The photomultiplier turns the flash into electrons and multiplies them about a million times, so each pulse's height measures the energy. That is how a spectral gamma ray tool can tell potassium, uranium and thorium apart.",
+      "effect": "scintillator-exhibit",
+      "zone": "detectors",
+      "step": 5
+    },
+    {
+      "id": "geiger",
+      "tool": "geiger",
+      "name": "Geiger–Müller tube",
+      "status": "open",
+      "position": [
+        33.6,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "caption": "A Geiger–Müller tube, cut away: a gas-filled tube with a thin wire down the middle at a high voltage. Most gamma rays pass straight through; now and then one knocks an electron out of the wall, and the electron sets off an avalanche of charge along the whole wire: one click. Every pulse is the same size, whatever the gamma ray's energy, so a Geiger counter counts but cannot measure energy. After each pulse the tube is dead for about a tenth of a millisecond.",
+      "effect": "gm-exhibit",
+      "zone": "detectors",
+      "step": 4
+    },
+    {
+      "id": "gamma-sources",
+      "tool": "gammasources",
+      "name": "Where gamma rays come from",
+      "status": "open",
+      "position": [
+        23.2,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "gamma-sources-exhibit",
+      "zone": "detectors",
+      "step": 1,
+      "caption": "Natural gamma rays come from three sources in rock: potassium-40, and the uranium-238 and thorium-232 decay series. Watch a nucleus decay step by step, giving off alpha and beta particles, and gamma rays at the steps that really do. Half-lives run from a fraction of a millisecond to billions of years."
+    },
+    {
+      "id": "gamma-rocks",
+      "tool": "gammarocks",
+      "name": "Radioactivity of rocks",
+      "status": "open",
+      "position": [
+        28.4,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "gamma-rocks-exhibit",
+      "zone": "detectors",
+      "step": 2,
+      "caption": "Eight rocks with their typical potassium, uranium and thorium contents. Click a rock to move the probe to it: clays, granite and potash salt read high, clean sand, limestone and salt low. The spectrum shows which elements the gamma rays come from."
+    },
+    {
+      "id": "gamma-matter",
+      "tool": "gammamatter",
+      "name": "Gamma rays meet matter",
+      "status": "open",
+      "position": [
+        33.6,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "gamma-matter-exhibit",
+      "zone": "detectors",
+      "step": 3,
+      "caption": "Put lead, steel, rock or water between a source and a detector and see how many gamma rays get through. Each half-value layer halves the beam. Lead stops gamma rays mainly because it is so dense: gram for gram, lead and water stop 1–3 MeV gamma rays about equally. It is also why a logging tool only sees the rock close to the borehole."
+    },
+    {
+      "id": "gamma-spectral",
+      "tool": "gammaspectral",
+      "name": "Spectral gamma ray log",
+      "status": "open",
+      "position": [
+        23.2,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "effect": "gamma-spectral-exhibit",
+      "zone": "detectors",
+      "step": 6,
+      "caption": "A spectral gamma ray tool logs up a cutaway well. It sorts each gamma ray by energy into potassium, uranium and thorium, so the log shows what makes a bed read high: clay, feldspar in a clean sand, or uranium in organic matter or along stylolites. Click a bed to send the tool there."
+    }
+  ],
+  "zones": [
+    {
+      "id": "geology",
+      "name": "Geology",
+      "colour": "#c9a86b",
+      "rect": [
+        -17.8,
+        3.6,
+        0.6,
+        10.6
+      ],
+      "banner": [
+        -8.6,
+        5.1,
+        3.4,
+        0
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Core",
+      "colour": "#9bc47a",
+      "rect": [
+        1.2,
+        3.6,
+        13.4,
+        10.6
+      ],
+      "banner": [
+        7.3,
+        5.1,
+        3.4,
+        0
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Logging tools",
+      "colour": "#5ec8ff",
+      "rect": [
+        -17,
+        -10.6,
+        15.8,
+        -5.6
+      ],
+      "banner": [
+        -0.5,
+        5.1,
+        -5.2,
+        0
+      ]
+    },
+    {
+      "id": "drilling",
+      "name": "Drilling",
+      "colour": "#e07b53",
+      "rect": [
+        14,
+        -3.2,
+        19.4,
+        3.2
+      ],
+      "banner": [
+        13.6,
+        5.1,
+        0,
+        90
+      ]
+    },
+    {
+      "id": "detectors",
+      "name": "Detecting gamma rays",
+      "colour": "#2ec5b6",
+      "rect": [
+        21.2,
+        1.6,
+        35.9,
+        14.4
+      ],
+      "banner": [
+        22.4,
+        3.9,
+        8,
+        90
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "hall",
+      "rect": [
+        -20,
+        -12,
+        20,
+        12
+      ]
+    },
+    {
+      "id": "annexe",
+      "rect": [
+        20.4,
+        1,
+        36.4,
+        15
+      ]
+    },
+    {
+      "id": "fame",
+      "rect": [
+        -26.2,
+        -11.3,
+        -20.4,
+        -4.7
+      ]
+    }
+  ],
+  "doorways": [
+    {
+      "rooms": [
+        "hall",
+        "annexe"
+      ],
+      "at": [
+        20.2,
+        6.75,
+        9.25,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "hall",
+        "fame"
+      ],
+      "at": [
+        -20.2,
+        -9.25,
+        -6.75,
+        2.6
+      ]
+    }
+  ]
+}

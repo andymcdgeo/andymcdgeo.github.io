@@ -1,0 +1,374 @@
+{
+  "note": "Explanation panels on each bay's backdrop (src/stations/bayPanels.ts). Keyed by station id. layout: band (one wide panel above the exhibit) or sides (two narrow panels either side of a tall exhibit). Keep each section to about 45 words so it stays large enough to read. The Bore Lab bay has none: its drilling display fills the backdrop.",
+  "footer": "Simplified for the hall. Numbers are typical values, not from a real well.",
+  "panels": {
+    "gamma": {
+      "layout": "band",
+      "heading": "Listening to the rock's own radioactivity",
+      "points": [
+        "All rocks give off gamma rays from potassium, uranium and thorium",
+        "Shales read high; clean sandstones and limestones usually read low",
+        "The log tells shale from sand and matches beds from well to well"
+      ],
+      "sections": [
+        {
+          "title": "The rock is the source",
+          "text": "All rocks hold traces of potassium-40, uranium and thorium, which give off gamma rays as they decay. Clays and shales hold the most, so they read high; clean sandstones and limestones usually read low."
+        },
+        {
+          "title": "Counting flashes",
+          "text": "A gamma ray absorbed in the sodium iodide crystal makes a tiny flash of light. The photomultiplier turns each flash into an electrical pulse, and the tool counts the pulses. The count rate is reported in API units."
+        },
+        {
+          "title": "What it is used for",
+          "text": "Telling shale from sand, estimating how much clay a bed holds, and matching the same beds from well to well. Spectral tools also sort the gamma rays by energy to separate potassium, uranium and thorium."
+        }
+      ]
+    },
+    "neutron": {
+      "layout": "band",
+      "heading": "Finding hydrogen, and so the pore space",
+      "points": [
+        "Hydrogen slows fast neutrons far faster than anything else",
+        "Hydrogen sits mostly in the pore water or oil, so it gives porosity",
+        "Gas holds less hydrogen, so gas-bearing rock reads low porosity"
+      ],
+      "sections": [
+        {
+          "title": "Fast neutrons out",
+          "text": "A source in the tool sends fast neutrons into the rock. They bounce off atomic nuclei, losing energy at each collision. Hydrogen, whose nucleus has almost the same mass as a neutron, slows them far faster than anything else."
+        },
+        {
+          "title": "Slow neutrons counted",
+          "text": "Helium-3 detectors near and far from the source count the slowed neutrons. Where there is plenty of hydrogen the neutrons slow and are captured close to the source, so the far detector counts fewer."
+        },
+        {
+          "title": "From counts to porosity",
+          "text": "Hydrogen sits mostly in the water or oil filling the pores, so the near-to-far ratio gives porosity. Gas holds less hydrogen and reads low, which is why gas shows as a crossover with the density log."
+        }
+      ]
+    },
+    "density": {
+      "layout": "sides",
+      "heading": "Weighing the rock with gamma rays",
+      "points": [
+        "A caesium-137 source sends 662 keV gamma rays into the rock",
+        "The denser the rock, the fewer gamma rays reach the detectors",
+        "The lighter the rock, the more pore space it holds"
+      ],
+      "sections": [
+        {
+          "title": "Gamma rays in",
+          "text": "A caesium-137 source sends 662 keV gamma rays into the rock. They scatter off electrons (Compton scattering), losing energy each time, and some are absorbed. The more electrons in the way, the fewer reach the detectors, and electron density follows bulk density closely."
+        },
+        {
+          "title": "Two detectors",
+          "text": "The short-spaced detector sees mostly the mudcake and the rock nearest the wall; the long-spaced one sees deeper. Together they correct for the mudcake."
+        },
+        {
+          "title": "Density and Pe",
+          "text": "Porosity follows from bulk density: the lighter the rock, the more pore space. Low-energy gamma rays are absorbed in a way that depends on the elements present (Pe), which helps tell sandstone from limestone and dolomite."
+        }
+      ]
+    },
+    "resistivity": {
+      "layout": "band",
+      "heading": "Finding oil and gas by electrical resistivity",
+      "points": [
+        "Salty water conducts; oil, gas and quartz grains hardly do",
+        "A bed full of oil or gas reads far more resistive than one of water",
+        "With porosity, resistivity shows how much of the pores hold oil or gas"
+      ],
+      "sections": [
+        {
+          "title": "Currents without contact",
+          "text": "An alternating current in the transmitter coil induces rings of current (eddy currents) in the rock around the borehole. Their magnetic field is picked up by the receiver coils: the stronger it is, the more conductive the rock."
+        },
+        {
+          "title": "Water conducts, oil does not",
+          "text": "Salty formation water carries current easily. Oil, gas and quartz grains hardly conduct at all, so a porous bed full of hydrocarbons reads far more resistive than the same bed full of water. Clay minerals conduct too, so shales also read low."
+        },
+        {
+          "title": "How much is hydrocarbon",
+          "text": "With porosity from other logs and the resistivity of the formation water, Archie's equation (for clean, clay-free rock) turns resistivity into water saturation; the rest of the pore space holds oil or gas."
+        }
+      ]
+    },
+    "acoustic": {
+      "layout": "band",
+      "heading": "Timing sound through the borehole wall",
+      "points": [
+        "Slowness: how long sound takes per foot of rock, in microseconds",
+        "Sound is slower in pore fluid than grains, so slowness gives porosity",
+        "Slowness also ties the well to seismic data and gives rock stiffness"
+      ],
+      "sections": [
+        {
+          "title": "A pulse of sound",
+          "text": "The transmitter sends a sharp pulse through the mud. Where it meets the borehole wall at the critical angle it travels along the rock as a head wave and leaks back into the mud to reach a row of receivers."
+        },
+        {
+          "title": "Slowness",
+          "text": "The time the wave takes to cross the receivers gives the rock's slowness, in microseconds per foot. Compressional waves arrive first, then, in harder rock, shear waves. Mud, at about 200 µs/ft, is slower than most rock."
+        },
+        {
+          "title": "What it is used for",
+          "text": "Sound travels more slowly through pore fluid than through grains, so slowness gives porosity. It also ties the well to seismic data and gives the rock's stiffness, which matters for drilling and fracturing."
+        }
+      ]
+    },
+    "carbonate": {
+      "layout": "band",
+      "heading": "Limestone is made by living things",
+      "points": [
+        "Living things build carbonate sediment in warm, clear, shallow seas",
+        "Each setting, from deep basin to tidal flat, leaves a different rock",
+        "Changes after burial often set porosity more than the sediment does"
+      ],
+      "sections": [
+        {
+          "title": "A sediment factory",
+          "text": "Carbonate sediment is mostly made where it lies: corals, shells, algae and microbes build it in warm, clear, shallow seas. A platform grows towards sea level, with a reef rim facing the open water."
+        },
+        {
+          "title": "From basin to tidal flat",
+          "text": "Going landwards: deep basin, a steep slope of reef debris, the reef rim, a sheltered lagoon of muddy sand, then tidal flats and the sabkha, a salt flat where seawater evaporates. Each setting leaves a different rock."
+        },
+        {
+          "title": "Changed after burial",
+          "text": "Long after they form, carbonate rocks are altered by water flowing through them: grains dissolve to leave holes, cement fills pores, and limestone can turn to dolomite. Porosity and permeability are often set more by these changes than by the original sediment."
+        }
+      ]
+    },
+    "pore": {
+      "layout": "band",
+      "heading": "Where oil, gas and water live",
+      "points": [
+        "Porosity is the share of the rock's volume that is pore space",
+        "Permeability is how easily fluid flows from pore to pore",
+        "Saturation is the share of the pore space each fluid fills"
+      ],
+      "sections": [
+        {
+          "title": "Grains and pores",
+          "text": "A sandstone is a pack of grains, mostly quartz, with spaces between them. Porosity is the share of the rock's volume that is pore space; in a good reservoir sandstone it is often 20 to 30 per cent."
+        },
+        {
+          "title": "Flowing through",
+          "text": "Permeability is how easily fluid can flow from pore to pore. It depends on the narrow throats between the pores, so fine, poorly sorted or clay-filled sands flow far less than clean, coarse, well-sorted ones."
+        },
+        {
+          "title": "Sharing the space",
+          "text": "Water, oil and gas share the pores. Saturation is the share of the pore space each one fills. In most reservoirs some water clings to the grains and will not flow: the irreducible water saturation."
+        }
+      ]
+    },
+    "microscope": {
+      "layout": "band",
+      "heading": "Looking through a slice of rock",
+      "points": [
+        "A rock slice ground to 30 micrometres lets light through",
+        "Under crossed polarisers, colours help identify most minerals",
+        "A thin section shows the grains, pores and cements behind porosity"
+      ],
+      "sections": [
+        {
+          "title": "A thin section",
+          "text": "A slice of rock is glued to glass and ground down to 30 micrometres, thin enough for light to pass through most minerals. At that thickness each mineral shows its own colours and shapes."
+        },
+        {
+          "title": "Polarised light",
+          "text": "The microscope polarises the light below the slide and has a second polariser, the analyser, above it. With the two crossed, most minerals split the light and show interference colours that help identify them."
+        },
+        {
+          "title": "What geologists learn",
+          "text": "Which minerals are present, how the grains fit together, and the pores and cements between them. In a reservoir rock this shows why porosity and permeability are what they are."
+        }
+      ]
+    },
+    "core-bench": {
+      "layout": "band",
+      "heading": "The rock itself, brought to the surface",
+      "points": [
+        "A ring-shaped bit drills around a column of rock to bring it up",
+        "Small plugs cut from core are tested for porosity and permeability",
+        "Core is the only direct sample of deep rock: logs are calibrated to it"
+      ],
+      "sections": [
+        {
+          "title": "Cutting core",
+          "text": "A ring-shaped bit drills around a column of rock, which slides up into a core barrel. Brought to the surface, it is laid out in boxes in depth order and sawn lengthways into slabs."
+        },
+        {
+          "title": "Reading the core",
+          "text": "Geologists describe the rock type, grain size, sedimentary structures and fossils, bed by bed. Small cylinders (plugs) are cut out and measured in the laboratory for porosity and permeability."
+        },
+        {
+          "title": "Ground truth for the logs",
+          "text": "Core is the only direct sample of the rock at depth, so the logs are calibrated against it. Core depths and log depths often differ by a metre or more and are matched before the two are compared."
+        }
+      ]
+    },
+    "core-store": {
+      "layout": "band",
+      "heading": "Kept for the next question",
+      "points": [
+        "Each box holds a few metres of core, kept in depth order",
+        "The rock cannot be fetched again, so core is kept for decades",
+        "New ideas and methods send geologists back to old core"
+      ],
+      "sections": [
+        {
+          "title": "Box by box",
+          "text": "Each box holds a few metres of core, labelled with the well, the box number and the depth range, and boxes are kept in depth order. A long cored interval fills many boxes."
+        },
+        {
+          "title": "Kept for decades",
+          "text": "Coring is expensive and the rock cannot be fetched again, so core is stored long after a well is finished, often in national or company core stores."
+        },
+        {
+          "title": "Used again",
+          "text": "New ideas and new methods send geologists back to old core, for example to look again at a reservoir, or to study a rock for storing carbon dioxide or for geothermal energy."
+        }
+      ]
+    },
+    "gamma-sources": {
+      "layout": "band",
+      "heading": "Where natural gamma rays come from",
+      "points": [
+        "An unstable nucleus decays and becomes a different element",
+        "Spare energy leaves the new nucleus as a gamma ray: high-energy light",
+        "Nearly all gamma rays in rock come from potassium, uranium and thorium"
+      ],
+      "sections": [
+        {
+          "title": "Unstable nuclei",
+          "text": "Some atoms have nuclei that are not stable. Sooner or later each one decays, throwing out an alpha particle (two protons and two neutrons) or a beta particle (an electron), and becomes a different element."
+        },
+        {
+          "title": "The gamma ray",
+          "text": "Often the newly formed nucleus is left with spare energy, and settles by shedding it as a gamma ray: light of very high energy, measured in keV or MeV. Each nuclide gives off gamma rays of its own particular energies, like a fingerprint."
+        },
+        {
+          "title": "Three sources in rock",
+          "text": "Almost all natural gamma rays in rock come from potassium-40 and from the decay series of uranium-238 and thorium-232. The parents' half-lives are billions of years, which is why they are still here; their short-lived daughters are made afresh all the time."
+        }
+      ]
+    },
+    "gamma-rocks": {
+      "layout": "band",
+      "heading": "Which rocks are radioactive, and why",
+      "points": [
+        "Clays hold potassium and thorium, so shales read high",
+        "Organic-rich black shales trap uranium and can read very high",
+        "A spectral tool tells potassium, uranium and thorium apart by energy"
+      ],
+      "sections": [
+        {
+          "title": "Clays and feldspars",
+          "text": "Potassium sits in feldspar, mica and clay minerals, and clays also hold thorium. That is why shales read high on a gamma ray log and clean quartz sands read low."
+        },
+        {
+          "title": "Uranium and organic matter",
+          "text": "Uranium dissolves in water and is trapped by organic matter, so black shales that are rich in it can read very high: often the source rocks for oil and gas."
+        },
+        {
+          "title": "Telling them apart",
+          "text": "Each source gives off gamma rays of particular energies: potassium-40 at 1.46 MeV, uranium (through bismuth-214) at 1.76 MeV and thorium (through thallium-208) at 2.61 MeV. A spectral tool measures all three."
+        }
+      ]
+    },
+    "gamma-matter": {
+      "layout": "band",
+      "heading": "How gamma rays pass through matter",
+      "points": [
+        "In rock, gamma rays mostly bounce off electrons and lose energy",
+        "The share getting through falls exponentially with thickness",
+        "A gamma ray tool mostly sees the first few tens of centimetres of rock"
+      ],
+      "sections": [
+        {
+          "title": "All or nothing",
+          "text": "A gamma ray crosses a material untouched or interacts: it is absorbed (photoelectric effect), bounces off an electron, losing energy (Compton scattering) or, above 1.02 MeV, becomes an electron and a positron (pair production), which matters mainly in heavy elements such as lead. Rock mostly scatters."
+        },
+        {
+          "title": "Half and half again",
+          "text": "The chance of getting through falls exponentially with thickness. The half-value layer (narrow beam) is about 0.55 cm of lead but 8 cm of water for caesium-137. In the open, a thick shield lets more through as scattered rays: several times more for thick water or rock."
+        },
+        {
+          "title": "Why logs see so little rock",
+          "text": "Rock shields its own gamma rays, so a gamma ray tool mostly counts those from the first few tens of centimetres of rock round the borehole. Dense drilling mud and steel casing shield some too."
+        }
+      ]
+    },
+    "scintillator": {
+      "layout": "band",
+      "heading": "Measuring a gamma ray's energy",
+      "points": [
+        "A gamma ray makes a sodium iodide crystal give a flash of light",
+        "The brighter the flash, the more energy the gamma ray left",
+        "A photomultiplier turns flashes into pulses, sorted into a spectrum"
+      ],
+      "sections": [
+        {
+          "title": "A flash of light",
+          "text": "A gamma ray that hits a sodium iodide crystal leaves some or all of its energy with electrons, which make the crystal glow for a fraction of a microsecond: a flash with light in proportion to the energy left."
+        },
+        {
+          "title": "From light to a pulse",
+          "text": "The photomultiplier turns the light into electrons and multiplies them about a million times across its dynodes, making a pulse big enough to measure. Its height tells the energy."
+        },
+        {
+          "title": "Building a spectrum",
+          "text": "Sorting many pulses by height gives a spectrum: a peak where gamma rays left all their energy, and a lower shelf from those that scattered and escaped, ending at the Compton edge."
+        }
+      ]
+    },
+    "geiger": {
+      "layout": "band",
+      "heading": "Counting with a Geiger–Müller tube",
+      "points": [
+        "Now and then a gamma ray knocks an electron from the wall into the gas",
+        "The electron sets off a discharge along the wire: one pulse, one click",
+        "Every pulse is the same size, so it counts but cannot measure energy"
+      ],
+      "sections": [
+        {
+          "title": "Gas and a wire",
+          "text": "The tube is filled with gas, with a thin wire at a high voltage down the middle. Gamma rays seldom interact in the gas itself; now and then one knocks an electron out of the wall into it."
+        },
+        {
+          "title": "An avalanche",
+          "text": "That electron ionises the gas, and the freed electrons rush to the wire, ionising more on the way. The discharge spreads along the whole wire: one pulse, one click."
+        },
+        {
+          "title": "Counting, not measuring",
+          "text": "Every pulse is the same size, whatever the gamma ray's energy, so a Geiger counter counts but cannot tell energies apart. After each pulse it is briefly dead and misses any gamma ray that arrives."
+        }
+      ]
+    },
+    "gamma-spectral": {
+      "layout": "band",
+      "heading": "Potassium, uranium and thorium, logged down a well",
+      "points": [
+        "A spectral tool sorts the gamma rays it counts by their energy",
+        "Potassium, uranium and thorium each give their own peak",
+        "Leaving out uranium shows clay where total gamma ray misleads"
+      ],
+      "sections": [
+        {
+          "title": "Sorting by energy",
+          "text": "The tool's crystal measures each gamma ray's energy. Counts near 1.46 MeV come from potassium-40, near 1.76 MeV from bismuth-214 in the uranium series, and near 2.61 MeV from thallium-208 in the thorium series. Processing turns the counts into K in per cent, U and Th in ppm."
+        },
+        {
+          "title": "When gamma ray misleads",
+          "text": "A clean sand rich in feldspar reads high from potassium. Organic-rich shale and stylolites can hold a lot of uranium. The computed gamma ray (CGR) leaves uranium out, so it follows clay more closely than the total does."
+        },
+        {
+          "title": "Clues to the clay",
+          "text": "The ratio of thorium to potassium hints at the minerals: below about 2, feldspar or mica; about 2 to 3.5, illite; up to about 12, mixed-layer clays; higher, kaolinite. These are rules of thumb: mixtures blur them."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Hall of Fame",
+  "subtitle": "Key figures in geoscience and petrophysics. Click a portrait to read about them.",
+  "people": [
+    {
+      "id": "conrad-schlumberger",
+      "name": "Conrad Schlumberger",
+      "dates": "1878–1936",
+      "wall": "west",
+      "along": -9.9,
+      "role": "Father of well logging",
+      "bio": "A physics lecturer at the École des Mines in Paris, he began trials of electrical prospecting at the surface in 1912. With his brother Marcel he went on to record the first electrical log down a well, at Pechelbronn in Alsace in September 1927: the start of well logging."
+    },
+    {
+      "id": "marcel-schlumberger",
+      "name": "Marcel Schlumberger",
+      "dates": "1884–1953",
+      "wall": "west",
+      "along": -8,
+      "role": "Engineer of the partnership",
+      "bio": "The engineer of the two brothers, he turned Conrad's methods into instruments that worked in the field, and built up the company that became Schlumberger (now SLB), which took well logging round the world."
+    },
+    {
+      "id": "henri-doll",
+      "name": "Henri-Georges Doll",
+      "dates": "1902–1991",
+      "wall": "west",
+      "along": -6.1,
+      "role": "Inventor of modern resistivity tools",
+      "bio": "Conrad Schlumberger's son-in-law, he led the 1927 logging run at Pechelbronn. He later worked out the theory of the spontaneous potential (SP) log and invented the induction log and the laterolog, and founded Schlumberger-Doll Research."
+    },
+    {
+      "id": "gus-archie",
+      "name": "Gus Archie",
+      "dates": "1907–1978",
+      "wall": "north",
+      "along": -24.6,
+      "role": "Founder of petrophysics",
+      "bio": "A Shell petroleum engineer, Gustavus Archie published in 1942 the relations between a rock's resistivity, its porosity and how much of its pores hold water: Archie's law, still the foundation of working out oil and gas in place from logs. He also coined the word petrophysics."
+    },
+    {
+      "id": "henry-darcy",
+      "name": "Henry Darcy",
+      "dates": "1803–1858",
+      "wall": "north",
+      "along": -22.2,
+      "role": "Flow through porous rock",
+      "bio": "A French engineer who built Dijon's water supply. From experiments on water flowing through sand filters he published Darcy's law in 1856: the flow is proportional to the pressure drop. Permeability is still measured in darcies.",
+      "image": "hall-of-fame/henry-darcy.jpg",
+      "credit": "Unknown photographer, before 1858; public domain (Wikimedia Commons)"
+    },
+    {
+      "id": "william-smith",
+      "name": "William Smith",
+      "dates": "1769–1839",
+      "wall": "south",
+      "along": -25.4,
+      "role": "Map maker of the strata",
+      "bio": "A canal surveyor who found that each layer of rock can be recognised by the fossils it contains. His 1815 geological map of England and Wales was the first of a whole country, and the idea of tracing beds from place to place is what correlating logs between wells still does.",
+      "image": "hall-of-fame/william-smith.jpg",
+      "credit": "Hugues Fourau, 1837; public domain (Wikimedia Commons)"
+    },
+    {
+      "id": "mary-anning",
+      "name": "Mary Anning",
+      "dates": "1799–1847",
+      "wall": "south",
+      "along": -24,
+      "role": "Fossil hunter of Lyme Regis",
+      "bio": "A collector and palaeontologist on the Dorset coast, she found the first ichthyosaur skeleton to be correctly identified (with her brother Joseph, about 1811 to 1812), the first complete plesiosaur (1823) and a British pterosaur (1828). Her finds shaped early ideas about extinction.",
+      "image": "hall-of-fame/mary-anning.jpg",
+      "credit": "Unknown artist, before 1842, Natural History Museum, London; public domain (Wikimedia Commons)"
+    },
+    {
+      "id": "inge-lehmann",
+      "name": "Inge Lehmann",
+      "dates": "1888–1993",
+      "wall": "south",
+      "along": -22.6,
+      "role": "Discoverer of the inner core",
+      "bio": "A Danish seismologist who, from the way earthquake waves arrive across the globe, showed in 1936 that the Earth has a solid inner core inside its liquid outer core. Reading waves that have passed through rock is the same idea that sonic and seismic logging use.",
+      "image": "hall-of-fame/inge-lehmann.jpg",
+      "credit": "Even Neuhaus, 1932, Royal Danish Library; public domain in Denmark, CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+      "id": "marie-tharp",
+      "name": "Marie Tharp",
+      "dates": "1920–2006",
+      "wall": "south",
+      "along": -21.2,
+      "role": "Mapper of the ocean floor",
+      "bio": "Working with Bruce Heezen at Lamont, she mapped the ocean floor from echo-sounder records and found the rift valley running along the Mid-Atlantic Ridge, around 1952 to 1953: key evidence for continental drift and plate tectonics.",
+      "image": "hall-of-fame/marie-tharp.jpg",
+      "credit": "AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection; CC0 (Wikimedia Commons)"
+    }
+  ]
+}
