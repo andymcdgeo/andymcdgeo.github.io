@@ -1,38 +1,15 @@
 <!doctype html>
 <html lang="en-GB">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Downhole: a walk-through museum of well logging</title>
-    <meta name="description" content="Downhole: walk through a museum of well logging in your browser. Logging tools, the rocks they read, a gamma ray laboratory and a Hall of Fame, by Andy McDonald." />
-    <!-- The loading screen's own styles, inline so it is styled before any script loads -->
-    <style>html,body{background:#1b1714;height:100%;margin:0}#loading{z-index:30;color:#efe5d8;text-align:center;background:radial-gradient(120% 90% at 50% 20%,#3a2f27 0%,#221c18 55%,#15110f 100%);place-items:center;padding:24px;font-family:Segoe UI Variable Text,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;transition:opacity .45s;display:grid;position:fixed;inset:0}#loading.is-leaving{opacity:0;pointer-events:none}.ls-inner{width:min(560px,100%)}.ls-truss{color:#c8742f;opacity:.9;width:min(420px,86%);height:auto;margin-bottom:18px}.ls-inner h1{letter-spacing:.01em;margin:0;font-size:clamp(1.8rem,5vw,2.6rem);font-weight:650}.ls-sub{color:#b9ab9a;margin:8px 0 28px;font-size:1rem;line-height:1.45}.ls-bar{background:#ffffff1a;border-radius:999px;height:4px;overflow:hidden}.ls-bar i{background:linear-gradient(90deg,#c8742f,#f0b04a);width:0;height:100%;transition:width .35s;display:block}.ls-step{color:#b9ab9a;min-height:1.4em;margin:12px 0 0;font-size:.9rem}.ls-enter{font:inherit;color:#fff8ef;cursor:pointer;background:#c8742f;border:0;border-radius:999px;margin-top:22px;padding:12px 28px;font-size:1.05rem;font-weight:600;box-shadow:0 8px 24px #c8742f59}.ls-enter:hover,.ls-enter:focus-visible{background:#d9853c;outline:none}.ls-enter[hidden]{display:none}.ls-hint{color:#8f8273;margin:18px 0 0;font-size:.85rem}#loading.is-ready .ls-bar,#loading.is-ready .ls-step{display:none}#loading.is-failed .ls-step{color:#f08a7a;white-space:pre-wrap}</style>
-    <script type="module" crossorigin src="./assets/index-BkFtZ2jy.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DoHqwKmD.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CfaAFPmv.css">
-      <script data-goatcounter="https://andymcdgeo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <meta charset="utf-8" />
+    <title>Petrophysics Museum</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="/labs/petrophysics-museum/" />
+    <!-- Downhole was renamed the Petrophysics Museum: forward old links to it -->
+    <meta http-equiv="refresh" content="0; url=/labs/petrophysics-museum/" />
+    <script>location.replace("/labs/petrophysics-museum/" + location.search + location.hash);</script>
   </head>
   <body>
-    <canvas id="renderCanvas" tabindex="0"></canvas>
-    <div id="ui"></div>
-    <div id="loading" role="dialog" aria-label="Loading Downhole">
-      <div class="ls-inner">
-        <!-- A portal frame with its Warren truss, as in the hall -->
-        <svg class="ls-truss" viewBox="0 0 420 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20 145 V62 L210 12 L400 62 V145" />
-          <path d="M20 88 H400" />
-          <path d="M67.5 88 L67.5 50 M115 88 L115 37 M162.5 88 L162.5 25 M210 88 L210 12 M257.5 88 L257.5 25 M305 88 L305 37 M352.5 88 L352.5 50" stroke-width="1.8" />
-          <path d="M20 88 L67.5 50 M67.5 88 L115 37 M115 88 L162.5 25 M162.5 88 L210 12 M257.5 25 L210 88 M305 37 L257.5 88 M352.5 50 L305 88 M400 62 L352.5 88" stroke-width="1.8" />
-          <path d="M210 88 V104" stroke-width="1.5" />
-          <path d="M196 116 L210 104 L224 116 Z" fill="currentColor" stroke-width="1.5" />
-        </svg>
-        <h1>Downhole</h1>
-        <p class="ls-sub">A walk-through museum of well logging and the rocks it measures</p>
-        <div class="ls-bar"><i></i></div>
-        <p class="ls-step">Loading…</p>
-        <button class="ls-enter" type="button" hidden>Enter the hall</button>
-        <p class="ls-hint">Walk with W A S D or the arrow keys · drag with the mouse to look around · F to inspect an exhibit</p>
-      </div>
-    </div>
+    <p>Downhole is now the <a href="/labs/petrophysics-museum/">Petrophysics Museum</a>.</p>
   </body>
 </html>
