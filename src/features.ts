@@ -9,5 +9,5 @@ export const FEATURES = {
    * at /labs/petrophysics-museum/ either way (to hide it from search engines as well, republish it
    * from its own project with `npm run publish:site -- --unlisted`).
    */
-  petrophysicsMuseum: true,
+  petrophysicsMuseum: false,
 };
