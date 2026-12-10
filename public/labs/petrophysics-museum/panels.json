@@ -369,6 +369,167 @@
           "text": "The ratio of thorium to potassium hints at the minerals: below about 2, feldspar or mica; about 2 to 3.5, illite; up to about 12, mixed-layer clays; higher, kaolinite. These are rules of thumb: mixtures blur them."
         }
       ]
+    },
+    "res-ohm": {
+      "layout": "band",
+      "heading": "Voltage, current and resistance",
+      "points": [
+        "Voltage pushes, current flows, resistance holds it back: I = V/R",
+        "Resistance belongs to the piece: R = ρL/A",
+        "Resistivity belongs to the material, so logs report it in Ω·m"
+      ],
+      "sections": [
+        {
+          "title": "Ohm's law",
+          "text": "A voltage is an electrical push. It drives a current, a flow of charge, through whatever joins the terminals. The harder the material resists, the smaller the current: I = V/R. Plot voltage against current and you get a straight line whose slope is the resistance."
+        },
+        {
+          "title": "Resistance and resistivity",
+          "text": "A longer sample has twice the resistance; a fatter one has half. Resistivity, ρ = RA/L, removes the size and leaves a property of the material alone. Copper is about 10⁻⁸ Ω·m, sea water 0.2, wet sandstone a few Ω·m and dry rock billions."
+        },
+        {
+          "title": "Why it matters underground",
+          "text": "Metals conduct with free electrons. Rocks conduct only through salty water in their pores, where sodium and chloride ions carry the current. A rock full of oil or gas resists far more than the same rock full of brine, and that is what resistivity logs detect."
+        }
+      ]
+    },
+    "res-conduct": {
+      "layout": "band",
+      "heading": "Why rocks conduct",
+      "points": [
+        "Quartz and calcite grains are insulators",
+        "Ions in the pore water carry the current",
+        "Oil in the pores blocks the way"
+      ],
+      "sections": [
+        {
+          "title": "Ions, not grains",
+          "text": "Rock grains barely conduct. The current is carried by sodium and chloride ions dissolved in the water filling the pores, so it winds round the grains. More salt means more ions and lower resistivity, which is why sea water conducts far better than fresh water."
+        },
+        {
+          "title": "Heat helps",
+          "text": "Warm water lets ions move faster, so a brine at 100 °C is less than half as resistive as at room temperature. Logs are read with Rw corrected to the temperature of the formation, often from a water sample or the SP log."
+        },
+        {
+          "title": "Oil insulates",
+          "text": "Oil does not conduct. In a water-wet rock it sits in the middle of the pores while water coats the grains, and it blocks the ions' paths. The more oil, the higher the resistivity: the reason resistivity logs find hydrocarbons."
+        }
+      ]
+    },
+    "res-archie": {
+      "layout": "band",
+      "heading": "Archie's law",
+      "points": [
+        "Formation factor F = a/φ^m",
+        "Resistivity index I = Sw^−n",
+        "Turned round, it gives water saturation"
+      ],
+      "sections": [
+        {
+          "title": "Measuring a plug",
+          "text": "A steady current flows through the plug from end electrodes A to B, and a voltmeter reads two rings, M and N, round its middle. Reading voltage away from the end plates keeps contact resistance out, so resistivity is (V/I) × area ÷ ring spacing."
+        },
+        {
+          "title": "Gus Archie, 1942",
+          "text": "Working for Shell, Archie found that a clean rock full of brine is a/φ^m times as resistive as the brine. Replacing brine with oil raises it by Sw^−n. Plotted on log scales, lab measurements fall on straight lines with slopes −m and −n."
+        },
+        {
+          "title": "Using it on a log",
+          "text": "With porosity from a porosity log, Rw from a water sample and Rt from a deep resistivity log, Sw = (a·Rw/(φ^m·Rt))^(1/n). It assumes clean, water-wet, uniform rock; shaly sands need other models such as Waxman–Smits."
+        }
+      ]
+    },
+    "res-invasion": {
+      "layout": "band",
+      "heading": "The invaded zone",
+      "points": [
+        "Mud filtrate flushes the rock next to the hole",
+        "Rxo near the hole, Rt in the rock beyond",
+        "Shallow and deep curves part where the zones differ"
+      ],
+      "sections": [
+        {
+          "title": "Flushed zone",
+          "text": "While the well is drilled, mud pressure forces filtrate into permeable rock. Next to the hole it replaces almost all the formation water and much of the oil. That flushed zone has its own resistivity, Rxo."
+        },
+        {
+          "title": "Slowing front",
+          "text": "Mudcake on the wall soon slows the flow, so the filtrate volume grows with the square root of time. It fills pores in an ever wider ring, so the front slows. After a day or two it is typically two to three hole diameters across."
+        },
+        {
+          "title": "What tools see",
+          "text": "Each tool takes its reading from a different depth into the rock. Shallow curves mostly see Rxo and deep curves mostly see Rt. Fresh filtrate in a water sand lifts the shallow curve; salty filtrate in an oil sand pulls it down."
+        }
+      ]
+    },
+    "res-laterolog": {
+      "layout": "band",
+      "heading": "The laterolog: focusing current into the rock",
+      "points": [
+        "Guard electrodes squeeze the measure current into a thin sheet",
+        "Deep returns current far away; shallow returns it to the tool",
+        "Needs conductive mud: no reading at all in oil-based mud"
+      ],
+      "sections": [
+        {
+          "title": "Why focus",
+          "text": "A single electrode in salty mud is short-circuited: its current runs along the conductive mud instead of into the rock. Guard electrodes either side, held at the same potential as the measure electrode, leave no voltage along the hole, so the current must go straight out."
+        },
+        {
+          "title": "Deep and shallow",
+          "text": "The deep laterolog returns its current far away, at the surface, so the sheet reaches well past the invaded zone. The shallow laterolog returns it to electrodes on the tool, so the sheet bends back and reads more of the invaded zone. Comparing the two reveals invasion."
+        },
+        {
+          "title": "Where it works",
+          "text": "Laterologs work best in salty mud: the reading adds up the zones like resistances in series. They cannot work in oil-based mud, because no current can leave the tool. In fresh mud a resistive invaded zone pulls the reading up, so induction is often preferred."
+        }
+      ]
+    },
+    "res-induction": {
+      "layout": "band",
+      "heading": "The induction tool: reading rock without touching it",
+      "points": [
+        "An alternating current in a coil induces ground loops in the rock",
+        "Their field gives a receiver signal proportional to conductivity",
+        "Works in oil-based mud; struggles in very salty mud"
+      ],
+      "sections": [
+        {
+          "title": "Ground loops",
+          "text": "The transmitter coil carries an alternating current of about 20 kHz. Its changing magnetic field drives circular currents, ground loops, in the rock round the hole, stronger where the rock conducts better. Their own field induces a voltage in the receiver coil, proportional to conductivity."
+        },
+        {
+          "title": "Spacing and depth",
+          "text": "Each loop's share of the signal follows Doll's geometric factor: most comes from about half a coil spacing out, midway between the coils. A wider spacing reads deeper, past the invaded zone; modern array tools combine several spacings."
+        },
+        {
+          "title": "Credit and limits",
+          "text": "Henri-Georges Doll developed the induction log at Schlumberger in the late 1940s for wells drilled with oil-based mud, where a laterolog cannot work. It reads conductivity, so it suits conductive rock; very salty mud and very resistive rock defeat it."
+        }
+      ]
+    },
+    "res-readlog": {
+      "layout": "band",
+      "heading": "Reading a resistivity log",
+      "points": [
+        "Same sand: oil reads far more resistive than water",
+        "Archie turns Rt, porosity and Rw into saturation",
+        "High resistivity alone does not mean oil"
+      ],
+      "sections": [
+        {
+          "title": "Spotting the oil",
+          "text": "Clean sands show low gamma ray. In the water sand deep resistivity is below 1 ohm.m; the same sand holding oil reads about 17. Below the oil/water contact the reading drops back, because the pores are full of salty water again."
+        },
+        {
+          "title": "Archie's law",
+          "text": "Water saturation is Sw = (a·Rw / (φ^m·Rt))^(1/n). Here the deep curve stands in for Rt and the porosity comes from other logs. Sw near 20% means about four-fifths of the pore space holds oil."
+        },
+        {
+          "title": "Traps",
+          "text": "Shale conducts through its clay, so Archie does not apply there. The tight limestone is very resistive, but it has almost no porosity to hold oil. Where invasion has reached, the shallow and deep curves part."
+        }
+      ]
     }
   }
 }

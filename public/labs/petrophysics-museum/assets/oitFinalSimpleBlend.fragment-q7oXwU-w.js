@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{Xh as t,Zh as n}from"./index-Bv4nS186.js";var r,i,a;e((()=>{n(),r=`oitFinalSimpleBlendPixelShader`,i=`precision highp float;uniform sampler2D uFrontColor;void main() {ivec2 fragCoord=ivec2(gl_FragCoord.xy);vec4 frontColor=texelFetch(uFrontColor,fragCoord,0);glFragColor=frontColor;}
+`,t.ShadersStore[r]||(t.ShadersStore[r]=i),a={name:r,shader:i}}))();export{a as oitFinalSimpleBlendPixelShader};

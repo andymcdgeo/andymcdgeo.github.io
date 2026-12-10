@@ -279,6 +279,118 @@
       "zone": "detectors",
       "step": 6,
       "caption": "A spectral gamma ray tool logs up a cutaway well. It sorts each gamma ray by energy into potassium, uranium and thorium, so the log shows what makes a bed read high: clay, feldspar in a clean sand, or uranium in organic matter or along stylolites. Click a bed to send the tool there."
+    },
+    {
+      "id": "res-ohm",
+      "tool": "resohm",
+      "name": "Voltage, current and resistance",
+      "status": "open",
+      "position": [
+        39.6,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "res-ohm-exhibit",
+      "zone": "resistivity",
+      "step": 1,
+      "caption": "A teaching bench with a power supply, an ammeter, a voltmeter and eight samples, from copper to dry sandstone. Change a sample's length and thickness and watch its resistance change while its resistivity stays the same. Logging tools measure resistivity, in Ω·m, a property of the rock itself."
+    },
+    {
+      "id": "res-conduct",
+      "tool": "resconduct",
+      "name": "Why rocks conduct",
+      "status": "open",
+      "position": [
+        44.8,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "res-conduct-exhibit",
+      "zone": "resistivity",
+      "step": 2,
+      "caption": "Sand grains are quartz, and quartz does not conduct. A rock carries current only through the salty water in its pores, so saltier and warmer water lowers its resistivity and oil raises it."
+    },
+    {
+      "id": "res-archie",
+      "tool": "resarchie",
+      "name": "Archie's law",
+      "status": "open",
+      "position": [
+        53.4,
+        0,
+        12.2
+      ],
+      "rotationY": 180,
+      "effect": "res-archie-exhibit",
+      "zone": "resistivity",
+      "step": 3,
+      "caption": "A core plug sits in a four-electrode cell: current flows end to end and a voltmeter reads two rings between. Archie found how its resistivity depends on porosity and on how much of the pore space holds water, and petrophysicists turn his law round to find oil."
+    },
+    {
+      "id": "res-invasion",
+      "tool": "resinvasion",
+      "name": "The invaded zone",
+      "status": "open",
+      "position": [
+        53.6,
+        0,
+        8.0
+      ],
+      "rotationY": -90,
+      "effect": "res-invasion-exhibit",
+      "zone": "resistivity",
+      "step": 4,
+      "caption": "Drilling mud does not stay in the hole. Its filtrate soaks into permeable rock, pushing out the formation water and some oil. Watch the front creep out and see how shallow, medium and deep tools read the zones it leaves."
+    },
+    {
+      "id": "res-laterolog",
+      "tool": "reslaterolog",
+      "name": "The laterolog",
+      "status": "open",
+      "position": [
+        52.8,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "effect": "res-laterolog-exhibit",
+      "zone": "resistivity",
+      "step": 5,
+      "caption": "A laterolog in a borehole cut through the rock, its current shown as streams of light. Guard electrodes squeeze the measure current into a thin sheet that pushes deep into the rock; switch them off and the current runs along the salty mud instead."
+    },
+    {
+      "id": "res-induction",
+      "tool": "resinduction",
+      "name": "The induction tool",
+      "status": "open",
+      "position": [
+        46.6,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "effect": "res-induction-exhibit",
+      "zone": "resistivity",
+      "step": 6,
+      "caption": "A two-coil induction tool, the kind Henri-Georges Doll invented in the late 1940s. Alternating current in one coil induces glowing ground loops in the rock, and their field induces a signal in the other coil in proportion to the rock's conductivity."
+    },
+    {
+      "id": "res-readlog",
+      "tool": "resreadlog",
+      "name": "Reading a resistivity log",
+      "status": "open",
+      "position": [
+        39.6,
+        0,
+        3.8
+      ],
+      "rotationY": 0,
+      "effect": "res-readlog-exhibit",
+      "zone": "resistivity",
+      "step": 7,
+      "caption": "A resistivity log read the way a petrophysicist reads it. Follow the tool through shale, a water sand, an oil sand and a tight limestone, and watch Archie's law turn resistivity and porosity into water saturation."
     }
   ],
   "zones": [
@@ -366,6 +478,23 @@
         8,
         90
       ]
+    },
+    {
+      "id": "resistivity",
+      "name": "Resistivity laboratory",
+      "colour": "#f0a830",
+      "rect": [
+        37.6,
+        1.6,
+        55.5,
+        14.4
+      ],
+      "banner": [
+        38.8,
+        3.9,
+        8,
+        90
+      ]
     }
   ],
   "rooms": [
@@ -395,6 +524,15 @@
         -20.4,
         -4.7
       ]
+    },
+    {
+      "id": "resistivity",
+      "rect": [
+        36.8,
+        1,
+        56,
+        15
+      ]
     }
   ],
   "doorways": [
@@ -419,6 +557,18 @@
         -20.2,
         -9.25,
         -6.75,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "annexe",
+        "resistivity"
+      ],
+      "at": [
+        36.6,
+        6.75,
+        9.25,
         2.6
       ]
     }
