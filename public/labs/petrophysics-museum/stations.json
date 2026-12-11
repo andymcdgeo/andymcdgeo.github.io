@@ -391,6 +391,186 @@
       "zone": "resistivity",
       "step": 7,
       "caption": "A resistivity log read the way a petrophysicist reads it. Follow the tool through shale, a water sand, an oil sand and a tight limestone, and watch Archie's law turn resistivity and porosity into water saturation."
+    },
+    {
+      "id": "sonic-waves",
+      "tool": "sonic",
+      "name": "How sound travels through rock",
+      "status": "coming-soon",
+      "position": [
+        42.0,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "sonic",
+      "step": 1,
+      "caption": "Coming soon: compressional and shear waves, and why sound travels faster through hard, tight rock than through soft, porous rock."
+    },
+    {
+      "id": "sonic-tool",
+      "tool": "sonic",
+      "name": "The sonic tool",
+      "status": "coming-soon",
+      "position": [
+        36.0,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "sonic",
+      "step": 2,
+      "caption": "Coming soon: a transmitter and an array of receivers measure how long sound takes to travel along the borehole wall, its slowness in microseconds per foot."
+    },
+    {
+      "id": "sonic-porosity",
+      "tool": "sonic",
+      "name": "Slowness and porosity",
+      "status": "coming-soon",
+      "position": [
+        30.0,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "sonic",
+      "step": 3,
+      "caption": "Coming soon: from slowness to porosity, and how sonic logs tie wells to seismic."
+    },
+    {
+      "id": "sonic-waveforms",
+      "tool": "sonic",
+      "name": "Waveforms and array sonics",
+      "status": "coming-soon",
+      "position": [
+        24.0,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "sonic",
+      "step": 4,
+      "caption": "Coming soon: full waveforms, shear and Stoneley waves, and what they tell us about rock strength and fractures."
+    },
+    {
+      "id": "nmr-spins",
+      "tool": "nmr",
+      "name": "Spinning protons",
+      "status": "coming-soon",
+      "position": [
+        15.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nmr",
+      "step": 1,
+      "caption": "Coming soon: hydrogen nuclei line up in a magnetic field, and a radio pulse tips them over. Their echoes tell us about the fluids in the pores."
+    },
+    {
+      "id": "nmr-t2",
+      "tool": "nmr",
+      "name": "Relaxation and pore size",
+      "status": "coming-soon",
+      "position": [
+        9.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nmr",
+      "step": 2,
+      "caption": "Coming soon: small pores relax quickly and large pores slowly, so the T2 distribution maps the pore sizes."
+    },
+    {
+      "id": "nmr-tool",
+      "tool": "nmr",
+      "name": "The NMR tool",
+      "status": "coming-soon",
+      "position": [
+        4.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nmr",
+      "step": 3,
+      "caption": "Coming soon: how a logging tool builds a magnetic field in the rock beside the borehole and listens for the echo train."
+    },
+    {
+      "id": "nmr-fluids",
+      "tool": "nmr",
+      "name": "Free fluid, bound fluid and permeability",
+      "status": "coming-soon",
+      "position": [
+        11.0,
+        0,
+        14.4
+      ],
+      "rotationY": 0,
+      "zone": "nmr",
+      "step": 4,
+      "caption": "Coming soon: splitting the porosity into clay-bound, capillary-bound and free fluid, and estimating permeability from it."
+    },
+    {
+      "id": "nuc-density",
+      "tool": "nuc",
+      "name": "Compton scattering and electron density",
+      "status": "coming-soon",
+      "position": [
+        -2.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nuclear",
+      "step": 1,
+      "caption": "Coming soon: gamma rays from a caesium source scatter off electrons in the rock; fewer come back from denser rock."
+    },
+    {
+      "id": "nuc-densitytool",
+      "tool": "nuc",
+      "name": "The density tool",
+      "status": "coming-soon",
+      "position": [
+        -8.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nuclear",
+      "step": 2,
+      "caption": "Coming soon: a pad pressed against the borehole wall, with a source, near and far detectors, and a correction for mudcake."
+    },
+    {
+      "id": "nuc-neutron",
+      "tool": "nuc",
+      "name": "Neutrons and hydrogen",
+      "status": "coming-soon",
+      "position": [
+        -14.5,
+        0,
+        25.6
+      ],
+      "rotationY": 180,
+      "zone": "nuclear",
+      "step": 3,
+      "caption": "Coming soon: fast neutrons slow down most quickly in collisions with hydrogen, so a neutron tool measures how much hydrogen, and so how much fluid, the rock holds."
+    },
+    {
+      "id": "nuc-crossover",
+      "tool": "nuc",
+      "name": "Density and neutron together",
+      "status": "coming-soon",
+      "position": [
+        -8.5,
+        0,
+        14.4
+      ],
+      "rotationY": 0,
+      "zone": "nuclear",
+      "step": 4,
+      "caption": "Coming soon: reading the two porosity curves together for lithology, shale and gas, where the curves cross over."
     }
   ],
   "zones": [
@@ -495,6 +675,57 @@
         8,
         90
       ]
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic laboratory",
+      "colour": "#6fb7e8",
+      "rect": [
+        21.2,
+        16.2,
+        45.6,
+        27.2
+      ],
+      "banner": [
+        45.4,
+        3.6,
+        21.7,
+        270
+      ]
+    },
+    {
+      "id": "nmr",
+      "name": "NMR laboratory",
+      "colour": "#b48ce6",
+      "rect": [
+        2.8,
+        13.2,
+        19.2,
+        27.2
+      ],
+      "banner": [
+        19.0,
+        3.6,
+        20.2,
+        270
+      ]
+    },
+    {
+      "id": "nuclear",
+      "name": "Density and neutron laboratory",
+      "colour": "#e88a6f",
+      "rect": [
+        -19.2,
+        13.2,
+        0.8,
+        27.2
+      ],
+      "banner": [
+        0.6,
+        3.6,
+        20.2,
+        270
+      ]
     }
   ],
   "rooms": [
@@ -533,6 +764,78 @@
         56,
         15
       ]
+    },
+    {
+      "id": "gallery",
+      "rect": [
+        20.4,
+        -12.4,
+        44.4,
+        0.6
+      ]
+    },
+    {
+      "id": "grand",
+      "rect": [
+        44.8,
+        -40,
+        56.0,
+        0.6
+      ]
+    },
+    {
+      "id": "courtyard",
+      "rect": [
+        -20.4,
+        -40,
+        44.4,
+        -12.8
+      ]
+    },
+    {
+      "id": "lobby",
+      "rect": [
+        46.8,
+        15.4,
+        56.0,
+        22.0
+      ]
+    },
+    {
+      "id": "sonic",
+      "rect": [
+        20.4,
+        15.4,
+        46.4,
+        28.0
+      ]
+    },
+    {
+      "id": "labb",
+      "rect": [
+        2.0,
+        12.4,
+        20.0,
+        28.0
+      ]
+    },
+    {
+      "id": "labc",
+      "rect": [
+        -20.0,
+        12.4,
+        1.6,
+        28.0
+      ]
+    },
+    {
+      "id": "software",
+      "rect": [
+        56.4,
+        -24.0,
+        78.4,
+        0.0
+      ]
     }
   ],
   "doorways": [
@@ -570,6 +873,116 @@
         6.75,
         9.25,
         2.6
+      ]
+    },
+    {
+      "rooms": [
+        "hall",
+        "gallery"
+      ],
+      "at": [
+        20.2,
+        -9.8,
+        -6.2,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "gallery",
+        "grand"
+      ],
+      "at": [
+        44.6,
+        -4.5,
+        -1.5,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "grand",
+        "courtyard"
+      ],
+      "at": [
+        44.6,
+        -40,
+        -12.8,
+        6.9
+      ]
+    },
+    {
+      "rooms": [
+        "resistivity",
+        "lobby"
+      ],
+      "wall": "z",
+      "at": [
+        15.2,
+        47.85,
+        50.35,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "lobby",
+        "sonic"
+      ],
+      "at": [
+        46.6,
+        17.45,
+        19.95,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "sonic",
+        "labb"
+      ],
+      "at": [
+        20.2,
+        19.75,
+        22.25,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "labb",
+        "labc"
+      ],
+      "at": [
+        1.8,
+        18.75,
+        21.25,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "labc",
+        "hall"
+      ],
+      "wall": "z",
+      "at": [
+        12.2,
+        -19.25,
+        -16.75,
+        2.6
+      ]
+    },
+    {
+      "rooms": [
+        "grand",
+        "software"
+      ],
+      "at": [
+        56.2,
+        -13.8,
+        -10.2,
+        3.4
       ]
     }
   ]

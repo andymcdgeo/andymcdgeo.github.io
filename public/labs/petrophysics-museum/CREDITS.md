@@ -9,6 +9,7 @@ Every third-party asset in this site, with its source and licence. CC0 assets ne
 | `textures/laminate_floor_02_*_1k.jpg` | Laminate Floor 02 (diffuse, OpenGL normal, AO/rough/metal) | Dario Barresi, Charlotte Baglioni | Poly Haven, polyhaven.com/a/laminate_floor_02 | CC0 | 29 Nov 2026 |
 | `textures/oak_veneer_01_*_1k.jpg` | Oak Veneer 01 (diffuse, OpenGL normal, AO/rough/metal) | Jenelle van Heerden | Poly Haven, polyhaven.com/a/oak_veneer_01 | CC0 | 29 Nov 2026 |
 | `textures/grey_plaster_*_1k.jpg` | Grey Plaster (diffuse, OpenGL normal, AO/rough/metal) | Rob Tuytel | Poly Haven, polyhaven.com/a/grey_plaster | CC0 | 29 Nov 2026 |
+| `textures/sandstone_blocks_08_*_1k.jpg` | Sandstone Blocks 08 (diffuse, OpenGL normal, AO/rough/metal) | Rob Tuytel | Poly Haven, polyhaven.com/a/sandstone_blocks_08 | CC0 | 10 Dec 2026 |
 
 ## Wall pictures (`pictures/pictures_atlas.jpg`)
 
@@ -40,5 +41,23 @@ From Wikimedia Commons; each portrait's credit is also shown with its biography 
 - `william-smith.jpg`: portrait of William Smith by Hugues Fourau, 1837. Public domain. https://commons.wikimedia.org/wiki/File:William_Smith_(geologist).jpg
 - `mary-anning.jpg`: portrait of Mary Anning, unknown artist, before 1842 (Natural History Museum, London). Public domain. https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg
 - `inge-lehmann.jpg`: Inge Lehmann, photograph by Even Neuhaus, 1932 (Royal Danish Library). Public domain in Denmark; also CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Inge_Lehman.jpg
-- `marie-tharp.jpg`: Marie Tharp aboard USNS Kane, 1968. AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection. Marked CC0 on Commons (to confirm before publishing). https://commons.wikimedia.org/wiki/File:Marie_Tharp_(cropped).jpg
+- `marie-tharp.jpg`: Marie Tharp aboard USNS Kane, 1968 (cropped from "Marty Weiss, Al Ballard, and Marie Tharp", contrast lightly raised). AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection. CC0 on Wikimedia Commons (uploaded from the AIP repository with a CC0 dedication). https://commons.wikimedia.org/wiki/File:Marty_Weiss,_Al_Ballard,_and_Marie_Tharp.jpg
 - `henry-darcy.jpg`: Henry Darcy, unknown photographer, before 1858. Public domain. https://commons.wikimedia.org/wiki/File:Henry_Darcy.jpg
+
+## Grand hall pictures (`grand-hall/`)
+
+Built by `scripts/build-grand-hall-pictures.py` from Wikimedia Commons (licences checked on each file's page, 10 Dec 2026). Each picture is resized (longest side 1600 px or less, saved as `grand-hall/<id>.webp`) and packed into `grand-hall/gallery_atlas.jpg`; otherwise unaltered. Each credit is also shown on the picture's caption plate and in its info card in the hall.
+
+| Picture | Author | Licence | Source |
+| --- | --- | --- | --- |
+| The Drake well, Titusville, Pennsylvania, 1859 (`drake-well.webp`) | Unknown photographer (reproduction copyrighted 1890) | Public domain | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:First_Oil_Well.jpg |
+| A burning gusher at Bibi-Heybat, Baku, 1900s (`baku-gusher.webp`) | Unknown photographer (photochrom postcard) | Public domain | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:The_Oil_Gush_Fire_in_Bibiheybat_photochrome.jpg |
+| Wells in the sea, Summerland, California, about 1901–03 (`summerland.webp`) | C. C. Pierce (1861–1946) | Public domain | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Summerland_oil_wells_on_the_Pacific_coast,_ca.1901-1903_(CHS-2229).jpg |
+| The Lucas gusher, Spindletop, Texas, 10 January 1901 (`spindletop.webp`) | John Trost (attributed; some sources credit the American Petroleum Institute) | Public domain | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Lucas_gusher.jpg |
+| A flowing well at Pechelbronn, Alsace, about 1920 (`pechelbronn.webp`) | Victor Forbin (1864–1947) | Public domain | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:XXe_-_Pechelbronn_-_02.jpg |
+| The first electrical log: Pechelbronn, 5 September 1927 (`first-log.webp`) | Ji-Elle | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Pechelbronn-Mus%C3%A9e_du_P%C3%A9trole_(25).jpg |
+| Derricks in downtown Kilgore, East Texas, 1939 (`kilgore.webp`) | Russell Lee, Farm Security Administration (Library of Congress) | Public domain (US government work, FSA/OWI; no known restrictions) | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Downtown_section_of_Kilgore,_Texas,_studded_with_oil_derricks_(LOC)_(55144885827).jpg |
+| A semi-submersible drilling rig in the North Sea (`north-sea.webp`) | Erik Christensen | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_Sea.jpg |
+| A wireline logging unit on an offshore rig, 2013 (`logging-unit.webp`) | Ciacho5 | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Well_logging_cabin_and_wire_161.jpg |
+| The core store: USGS Core Research Center, Colorado (`core-store.webp`) | Joshua Hicks, U.S. Geological Survey | Public domain (USGS); marked CC0 on Commons | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Rock_Core_Lab_Shelves.jpg |
+| Slabbed core laid out for examination (`slabbed-core.webp`) | Joshua Hicks | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Calco_Ferch_-1_Core.JPG |

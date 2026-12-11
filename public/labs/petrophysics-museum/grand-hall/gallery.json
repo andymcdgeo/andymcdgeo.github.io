@@ -1,0 +1,236 @@
+{
+  "atlas": "grand-hall/gallery_atlas.jpg",
+  "items": [
+    {
+      "id": "drake-well",
+      "wall": "north",
+      "along": 39.3,
+      "width": 2.027,
+      "height": 2.8,
+      "title": "The Drake well, Titusville, Pennsylvania, 1859",
+      "caption": "Edwin Drake (right) at the well that struck oil in August 1859 at 69½ feet. It launched the modern oil industry in the United States.",
+      "text": "In 1859 Edwin L. Drake, working for the Seneca Oil Company, set out to drill for oil rather than dig for it. His driller, William Smith, used a steam-powered cable-tool rig, and Drake drove an iron pipe down through the loose gravel to stop the hole caving in. In late August 1859 the well found oil at 69½ feet (about 21 m). Within months the valley of Oil Creek was crowded with derricks. This print, copyrighted in 1890, is a retouched photograph of Drake standing in front of the well.",
+      "credit": "Library of Congress, public domain, via Wikimedia Commons",
+      "author": "Unknown photographer (reproduction copyrighted 1890)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:First_Oil_Well.jpg",
+      "image": "grand-hall/drake-well.webp",
+      "cell": [
+        0.771484375,
+        0.3157552083333333,
+        0.9957682291666666,
+        0.6256510416666666
+      ]
+    },
+    {
+      "id": "baku-gusher",
+      "wall": "north",
+      "along": 42.8,
+      "width": 1.788,
+      "height": 2.8,
+      "title": "A burning gusher at Bibi-Heybat, Baku, 1900s",
+      "caption": "Around 1900 the oilfields of Baku, on the Caspian, made the Russian Empire briefly the world's largest oil producer.",
+      "text": "Oil seeps and hand-dug pits around Baku had been worked for centuries. Drilled wells and refineries came in the 19th century, and for a few years around 1900 the Russian Empire, mostly from Baku, produced more crude oil than the United States. Wells were drilled with no way to control the pressure: a well that struck a rich sand could flow uncontrolled for days as a 'fountain', and sometimes caught fire, as in this coloured postcard of Bibi-Heybat, south of the city.",
+      "credit": "Unknown photographer, public domain, via Wikimedia Commons",
+      "author": "Unknown photographer (photochrom postcard)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Oil_Gush_Fire_in_Bibiheybat_photochrome.jpg",
+      "image": "grand-hall/baku-gusher.webp",
+      "cell": [
+        0.5696614583333334,
+        0.3157552083333333,
+        0.767578125,
+        0.6256510416666666
+      ]
+    },
+    {
+      "id": "summerland",
+      "wall": "north",
+      "along": 46.35,
+      "width": 3.0,
+      "height": 2.413,
+      "title": "Wells in the sea, Summerland, California, about 1901–03",
+      "caption": "Drillers followed the oil sands out under the sea by building wooden wharves: among the first wells ever drilled offshore.",
+      "text": "At Summerland, near Santa Barbara, the oil-bearing sands ran out beneath the Pacific. From the late 1890s drillers built long wooden wharves out from the beach and set derricks on them, so the wells were drilled through the seawater into the sea bed. They are usually counted as the world's first offshore oil wells. The wells were shallow and small, and storms wrecked many of the wharves within a few years.",
+      "credit": "Photo: C. C. Pierce, public domain (California Historical Society, USC Libraries), via Wikimedia Commons",
+      "author": "C. C. Pierce (1861–1946)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Summerland_oil_wells_on_the_Pacific_coast,_ca.1901-1903_(CHS-2229).jpg",
+      "image": "grand-hall/summerland.webp",
+      "cell": [
+        0.6627604166666666,
+        0.6295572916666666,
+        0.9947916666666666,
+        0.896484375
+      ]
+    },
+    {
+      "id": "spindletop",
+      "wall": "east",
+      "along": -2.2,
+      "width": 2.058,
+      "height": 2.8,
+      "title": "The Lucas gusher, Spindletop, Texas, 10 January 1901",
+      "caption": "A well on a salt dome near Beaumont blew out, spraying oil over 100 feet high, and flowed for nine days before it was capped.",
+      "text": "Anthony Lucas believed that oil lay trapped against the salt dome beneath Spindletop Hill. On 10 January 1901 his well, drilled by the Hamill brothers with a rotary rig, blew out at a little over 1,000 feet, throwing the drill pipe out of the hole and then a column of oil more than 100 feet high. It flowed an estimated 100,000 barrels a day until it was brought under control nine days later. Spindletop made salt domes a target, made the rotary rig the tool of the Gulf Coast, and began the Texas oil boom.",
+      "credit": "Photo: attributed to John Trost, public domain, via Wikimedia Commons",
+      "author": "John Trost (attributed; some sources credit the American Petroleum Institute)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucas_gusher.jpg",
+      "image": "grand-hall/spindletop.webp",
+      "cell": [
+        0.001953125,
+        0.3157552083333333,
+        0.22981770833333334,
+        0.6256510416666666
+      ]
+    },
+    {
+      "id": "pechelbronn",
+      "wall": "east",
+      "along": -6.35,
+      "width": 1.942,
+      "height": 2.8,
+      "title": "A flowing well at Pechelbronn, Alsace, about 1920",
+      "caption": "One of Europe's oldest oilfields: oil sand was mined here from the 1740s, and wells were drilled from the 19th century.",
+      "text": "At Pechelbronn, north of Strasbourg, oil seeps were known for centuries, and oil-bearing sand was mined from shafts from the 1740s; drilled wells were added from the late 19th century, and both were still working in the 1920s. The field is famous in petrophysics because it was here, in 1927, that the Schlumberger brothers' team recorded the first electrical log. The photograph, from a French publication of about 1920, shows the derrick of a well where oil was flowing at surface.",
+      "credit": "Photo: Victor Forbin, public domain, via Wikimedia Commons",
+      "author": "Victor Forbin (1864–1947)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:XXe_-_Pechelbronn_-_02.jpg",
+      "image": "grand-hall/pechelbronn.webp",
+      "cell": [
+        0.001953125,
+        0.001953125,
+        0.216796875,
+        0.3118489583333333
+      ]
+    },
+    {
+      "id": "first-log",
+      "wall": "east",
+      "along": -17.0,
+      "width": 2.102,
+      "height": 2.8,
+      "title": "The first electrical log: Pechelbronn, 5 September 1927",
+      "caption": "This stone marks the world's first electrical log, run by H. G. Doll, Ch. Scheibli and R. Jost for the Schlumberger brothers.",
+      "text": "Conrad and Marcel Schlumberger had used electrical measurements to prospect from the surface. On 5 September 1927, in a well at Pechelbronn, their team (Henri Doll, Charles Scheibli and Roger Jost) lowered electrodes on a cable and measured the resistivity of the rocks at stations down the hole, plotting the readings by hand against depth. The Schlumbergers called it 'carottage électrique', electrical coring: a continuous picture of the rocks without cutting core. Every wireline log since descends from it. The stone stands outside the French oil museum at Merkwiller-Pechelbronn.",
+      "credit": "Photo: Ji-Elle, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Ji-Elle",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pechelbronn-Mus%C3%A9e_du_P%C3%A9trole_(25).jpg",
+      "image": "grand-hall/first-log.webp",
+      "cell": [
+        0.759765625,
+        0.001953125,
+        0.9925130208333334,
+        0.3118489583333333
+      ]
+    },
+    {
+      "id": "kilgore",
+      "wall": "east",
+      "along": -21.0,
+      "width": 3.0,
+      "height": 2.303,
+      "title": "Derricks in downtown Kilgore, East Texas, 1939",
+      "caption": "After the East Texas field was found in 1930, wells were drilled between shops and houses, derrick beside derrick.",
+      "text": "The East Texas field, discovered in 1930, was the largest oilfield then known in the lower 48 states. Town lots in Kilgore sat over the reservoir, and owners drilled on every one, so derricks stood among the shops of the main street; one downtown block was called the 'World's Richest Acre'. Overproduction from fields like this crashed the oil price in the early 1930s and led Texas to limit how much each well could produce. Russell Lee took this photograph for the US Farm Security Administration in April 1939.",
+      "credit": "Photo: Russell Lee, FSA/OWI, Library of Congress, public domain, via Wikimedia Commons",
+      "author": "Russell Lee, Farm Security Administration (Library of Congress)",
+      "licence": "Public domain (US government work, FSA/OWI; no known restrictions)",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_section_of_Kilgore,_Texas,_studded_with_oil_derricks_(LOC)_(55144885827).jpg",
+      "image": "grand-hall/kilgore.webp",
+      "cell": [
+        0.3268229166666667,
+        0.6295572916666666,
+        0.6588541666666666,
+        0.8844401041666666
+      ]
+    },
+    {
+      "id": "north-sea",
+      "wall": "east",
+      "along": -25.0,
+      "width": 2.9,
+      "height": 1.919,
+      "title": "A semi-submersible drilling rig in the North Sea",
+      "caption": "Floating rigs carried exploration into deep, stormy water: the North Sea's first oil and gas fields were found in the 1960s.",
+      "text": "After the Groningen gas field was found onshore in the Netherlands in 1959, companies looked offshore. The first British gas field in the North Sea, West Sole, was found in 1965, and Norway's Ekofisk oilfield in 1969. A semi-submersible rig such as Deepsea Delta, seen here in 2005, floats on pontoons ballasted below the waves, where it is steadier than a ship, and is held over the well by anchors or thrusters while it drills.",
+      "credit": "Photo: Erik Christensen, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Erik Christensen",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_Sea.jpg",
+      "image": "grand-hall/north-sea.webp",
+      "cell": [
+        0.001953125,
+        0.6295572916666666,
+        0.3229166666666667,
+        0.8421223958333334
+      ]
+    },
+    {
+      "id": "logging-unit",
+      "wall": "east",
+      "along": -36.2,
+      "width": 3.0,
+      "height": 2.25,
+      "title": "A wireline logging unit on an offshore rig, 2013",
+      "caption": "The cabin holds the operators and the recording electronics; the drum holds the armoured cable that lowers the tools down the well.",
+      "text": "Logging tools are run on an armoured electrical cable, the wireline, wound on a powered drum. The cable carries power and commands down and the measurements back up, and the depth is measured from the length of cable paid out. Modern tools measure resistivity, natural gamma rays, bulk density, neutron porosity, sound speed and more, and record them digitally, usually as the tools are pulled up the hole. On land the same equipment rides in a logging truck.",
+      "credit": "Photo: Ciacho5, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Ciacho5",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Well_logging_cabin_and_wire_161.jpg",
+      "image": "grand-hall/logging-unit.webp",
+      "cell": [
+        0.23372395833333334,
+        0.3157552083333333,
+        0.5657552083333334,
+        0.5647786458333334
+      ]
+    },
+    {
+      "id": "core-store",
+      "wall": "south",
+      "along": 38.55,
+      "width": 2.4,
+      "height": 1.588,
+      "title": "The core store: USGS Core Research Center, Colorado",
+      "caption": "Thousands of boxes of rock core, kept so that wells drilled decades ago can still be studied.",
+      "text": "Core is the only direct sample of rock from deep in a well. Once cut it is boxed, labelled with its depth and stored, because it cannot be collected again. Stores like the US Geological Survey's Core Research Center in Lakewood, Colorado keep core and cuttings from thousands of wells for anyone to study. Porosity, permeability and grain density measured on core plugs are what logs are calibrated against.",
+      "credit": "Photo: Joshua Hicks, USGS, public domain, via Wikimedia Commons",
+      "author": "Joshua Hicks, U.S. Geological Survey",
+      "licence": "Public domain (USGS); marked CC0 on Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Rock_Core_Lab_Shelves.jpg",
+      "image": "grand-hall/core-store.webp",
+      "cell": [
+        0.490234375,
+        0.001953125,
+        0.755859375,
+        0.177734375
+      ]
+    },
+    {
+      "id": "slabbed-core",
+      "wall": "south",
+      "along": 47.05,
+      "width": 2.4,
+      "height": 1.8,
+      "title": "Slabbed core laid out for examination",
+      "caption": "Cut lengthwise, core shows the layers, grain size and fractures that a log sees only as an average over tens of centimetres.",
+      "text": "Core is often 'slabbed': sawn lengthwise so that a flat face shows the rock's layering, grains, fossils, fractures and oil staining. Geologists lay it out in depth order and describe it foot by foot, then match it to the logs. Core depth and log depth seldom agree exactly, so the first step is to shift the core to fit the logs, using a gamma-ray scan of the core or distinctive beds. This is part of the California Oil No. 1 Ferch core in the Core Research Center's examination room.",
+      "credit": "Photo: Joshua Hicks, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Joshua Hicks",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Calco_Ferch_-1_Core.JPG",
+      "image": "grand-hall/slabbed-core.webp",
+      "cell": [
+        0.220703125,
+        0.001953125,
+        0.486328125,
+        0.201171875
+      ]
+    }
+  ]
+}
