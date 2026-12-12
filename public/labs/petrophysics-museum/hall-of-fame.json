@@ -11,7 +11,12 @@
       "role": "Map maker of the strata",
       "bio": "A canal surveyor who found that each layer of rock can be recognised by the fossils it contains. His 1815 geological map of England and Wales was the first of a whole country, and the idea of tracing beds from place to place is what correlating logs between wells still does.",
       "image": "hall-of-fame/william-smith.jpg",
-      "credit": "Hugues Fourau, 1837; public domain (Wikimedia Commons)"
+      "credit": "Hugues Fourau, 1837; public domain (Wikimedia Commons)",
+      "plaque": [
+        "First geological map of a whole country:",
+        "England and Wales, 1815",
+        "Traced strata by the fossils they hold"
+      ]
     },
     {
       "id": "mary-anning",
@@ -22,7 +27,12 @@
       "role": "Fossil hunter of Lyme Regis",
       "bio": "A collector and palaeontologist on the Dorset coast, she found the first ichthyosaur skeleton to be correctly identified (with her brother Joseph, about 1811 to 1812), the first complete plesiosaur (1823) and a British pterosaur (1828). Her finds shaped early ideas about extinction.",
       "image": "hall-of-fame/mary-anning.jpg",
-      "credit": "Unknown artist, before 1842, Natural History Museum, London; public domain (Wikimedia Commons)"
+      "credit": "Unknown artist, before 1842, Natural History Museum, London; public domain (Wikimedia Commons)",
+      "plaque": [
+        "First ichthyosaur correctly identified, c. 1811–12",
+        "First complete plesiosaur, 1823",
+        "Her finds shaped ideas of extinction"
+      ]
     },
     {
       "id": "henry-darcy",
@@ -33,65 +43,116 @@
       "role": "Flow through porous rock",
       "bio": "A French engineer who built Dijon's water supply. From experiments on water flowing through sand filters he published Darcy's law in 1856: the flow is proportional to the pressure drop. Permeability is still measured in darcies.",
       "image": "hall-of-fame/henry-darcy.jpg",
-      "credit": "Unknown photographer, before 1858; public domain (Wikimedia Commons)"
+      "credit": "Unknown photographer, before 1858; public domain (Wikimedia Commons)",
+      "plaque": [
+        "Darcy's law of flow through porous media, 1856",
+        "The darcy, the unit of permeability,",
+        "is named after him"
+      ]
     },
     {
       "id": "conrad-schlumberger",
       "name": "Conrad Schlumberger",
       "dates": "1878–1936",
       "wall": "east",
-      "along": -16.65,
+      "along": -16.31,
       "role": "Father of well logging",
-      "bio": "A physics lecturer at the École des Mines in Paris, he began trials of electrical prospecting at the surface in 1912. With his brother Marcel he went on to record the first electrical log down a well, at Pechelbronn in Alsace in September 1927: the start of well logging."
+      "bio": "A physics lecturer at the École des Mines in Paris, he began trials of electrical prospecting at the surface in 1912. With his brother Marcel he went on to record the first electrical log down a well, at Pechelbronn in Alsace in September 1927: the start of well logging.",
+      "plaque": [
+        "Electrical prospecting from the surface, 1912",
+        "With Marcel, the first electrical log",
+        "down a well: Pechelbronn, 1927"
+      ]
     },
     {
       "id": "marcel-schlumberger",
       "name": "Marcel Schlumberger",
       "dates": "1884–1953",
       "wall": "east",
-      "along": -19.55,
+      "along": -18.53,
       "role": "Engineer of the partnership",
-      "bio": "The engineer of the two brothers, he turned Conrad's methods into instruments that worked in the field, and built up the company that became Schlumberger (now SLB), which took well logging round the world."
+      "bio": "The engineer of the two brothers, he turned Conrad's methods into instruments that worked in the field, and built up the company that became Schlumberger (now SLB), which took well logging round the world.",
+      "plaque": [
+        "Turned Conrad's methods into field instruments",
+        "With Conrad, the first electrical log, 1927",
+        "Built the company that took logging worldwide"
+      ]
     },
     {
       "id": "inge-lehmann",
       "name": "Inge Lehmann",
       "dates": "1888–1993",
       "wall": "east",
-      "along": -22.45,
+      "along": -20.75,
       "role": "Discoverer of the inner core",
       "bio": "A Danish seismologist who, from the way earthquake waves arrive across the globe, showed in 1936 that the Earth has a solid inner core inside its liquid outer core. Reading waves that have passed through rock is the same idea that sonic and seismic logging use.",
       "image": "hall-of-fame/inge-lehmann.jpg",
-      "credit": "Even Neuhaus, 1932, Royal Danish Library; public domain in Denmark, CC BY-SA 4.0 (Wikimedia Commons)"
+      "credit": "Even Neuhaus, 1932, Royal Danish Library; public domain in Denmark, CC BY-SA 4.0 (Wikimedia Commons)",
+      "plaque": [
+        "Discovered the Earth's solid inner core, 1936",
+        "Read from earthquake waves recorded",
+        "across the globe"
+      ]
     },
     {
       "id": "henri-doll",
       "name": "Henri-Georges Doll",
       "dates": "1902–1991",
       "wall": "east",
-      "along": -25.35,
+      "along": -22.97,
       "role": "Inventor of modern resistivity tools",
-      "bio": "Conrad Schlumberger's son-in-law, he led the 1927 logging run at Pechelbronn. He later worked out the theory of the spontaneous potential (SP) log and invented the induction log and the laterolog, and founded Schlumberger-Doll Research."
+      "bio": "Conrad Schlumberger's son-in-law, he led the 1927 logging run at Pechelbronn. He later worked out the theory of the spontaneous potential (SP) log and invented the induction log and the laterolog, and founded Schlumberger-Doll Research.",
+      "plaque": [
+        "Led the first logging run, Pechelbronn, 1927",
+        "Theory of the spontaneous potential (SP) log",
+        "Invented the induction log and the laterolog"
+      ]
     },
     {
       "id": "gus-archie",
       "name": "Gus Archie",
       "dates": "1907–1978",
       "wall": "east",
-      "along": -34.75,
+      "along": -25.19,
       "role": "Founder of petrophysics",
-      "bio": "A Shell petroleum engineer, Gustavus Archie published in 1942 the relations between a rock's resistivity, its porosity and how much of its pores hold water: Archie's law, still the foundation of working out oil and gas in place from logs. He also coined the word petrophysics."
+      "bio": "A Shell petroleum engineer, Gustavus Archie published in 1942 the relations between a rock's resistivity, its porosity and how much of its pores hold water: Archie's law, still the foundation of working out oil and gas in place from logs. He also coined the word petrophysics.",
+      "plaque": [
+        "Archie's law, 1942: water saturation",
+        "from resistivity and porosity",
+        "Coined the word “petrophysics”"
+      ]
     },
     {
       "id": "marie-tharp",
       "name": "Marie Tharp",
       "dates": "1920–2006",
       "wall": "east",
-      "along": -37.85,
+      "along": -35.13,
       "role": "Mapper of the ocean floor",
       "bio": "Working with Bruce Heezen at Lamont, she mapped the ocean floor from echo-sounder records and found the rift valley running along the Mid-Atlantic Ridge, around 1952 to 1953: key evidence for continental drift and plate tectonics.",
       "image": "hall-of-fame/marie-tharp.jpg",
-      "credit": "AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection; CC0 (Wikimedia Commons)"
+      "credit": "AIP Emilio Segrè Visual Archives, Gift of Bill Woodward, USNS Kane Collection; CC0 (Wikimedia Commons)",
+      "plaque": [
+        "With Bruce Heezen, mapped the ocean floor",
+        "Found the rift valley of the Mid-Atlantic",
+        "Ridge, c. 1952–53: evidence for drift"
+      ]
+    },
+    {
+      "id": "derek-crombie",
+      "name": "Derek Crombie",
+      "dates": "At PGL from 1997",
+      "wall": "east",
+      "along": -37.97,
+      "role": "Petrophysicist, Geoactive",
+      "bio": "A petrophysicist who, the company's history says, joined Production Geoscience Ltd (PGL) in Banchory as a petrophysicist from Western Atlas Logging Services in 1997. With Frank Whitehead he built the first interactive graphical petrophysics interpretation modules, which became Interactive Petrophysics (IP), first released commercially in 1998 to 1999. The company's history says he later headed PGL's petrophysics consultancy as Chief Petrophysicist.",
+      "plaque": [
+        "With Frank Whitehead, built the first",
+        "interactive modules of Interactive",
+        "Petrophysics (IP), released 1998–99"
+      ],
+      "image": "hall-of-fame/derek-crombie.jpg",
+      "credit": "© Geoactive Limited, used with permission"
     }
   ]
 }

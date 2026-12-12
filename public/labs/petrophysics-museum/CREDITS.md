@@ -61,3 +61,8 @@ Built by `scripts/build-grand-hall-pictures.py` from Wikimedia Commons (licences
 | A wireline logging unit on an offshore rig, 2013 (`logging-unit.webp`) | Ciacho5 | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Well_logging_cabin_and_wire_161.jpg |
 | The core store: USGS Core Research Center, Colorado (`core-store.webp`) | Joshua Hicks, U.S. Geological Survey | Public domain (USGS); marked CC0 on Commons | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Rock_Core_Lab_Shelves.jpg |
 | Slabbed core laid out for examination (`slabbed-core.webp`) | Joshua Hicks | CC BY-SA 3.0 | Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Calco_Ferch_-1_Core.JPG |
+
+## Centenary gallery, "100 Years of the Well Log"
+
+The gallery (`src/engine/centenaryRoom.ts`) reuses seven of the grand hall pictures above, with the same credits shown on their caption plates and info cards: `pechelbronn.webp`, `first-log.webp`, `kilgore.webp`, `slabbed-core.webp`, `north-sea.webp`, `core-store.webp` and `logging-unit.webp`. No other images are used. The timeline panels, the recreated hand-plotted log (illustrative readings, not the 1927 values) and the "100" sculpture are made in code.
+- `hall-of-fame/derek-crombie.jpg`: Derek Crombie. © Geoactive Limited, from geoactive.com (author photo), used with permission (confirmed by the author, 11 December 2026).

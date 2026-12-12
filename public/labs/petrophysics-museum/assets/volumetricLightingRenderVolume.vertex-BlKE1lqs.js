@@ -1,0 +1,4 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{Fs as t,Is as n,Ls as r,Ms as i,Ns as a,Ps as o,Rs as s,Xh as c,Yh as l,js as u}from"./index-DlsAC4-3.js";var d,f,p,m;e((()=>{c(),r(),a(),t(),u(),d=`volumetricLightingRenderVolumeVertexShader`,f=`#include<__decl__sceneVertex>
+#include<__decl__meshVertex>
+attribute vec3 position;varying vec4 vWorldPos;void main(void) {vec4 worldPos=world*vec4(position,1.0);vWorldPos=worldPos;gl_Position=viewProjection*worldPos;}
+`,l.ShadersStore[d]||(l.ShadersStore[d]=f),p=[s,o,n,i];for(let e of p)l.IncludesShadersStore[e.name]||(l.IncludesShadersStore[e.name]=e.shader);m={name:d,shader:f}}))();export{m as volumetricLightingRenderVolumeVertexShader};

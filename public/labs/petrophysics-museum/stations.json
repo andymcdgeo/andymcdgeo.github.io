@@ -571,6 +571,404 @@
       "zone": "nuclear",
       "step": 4,
       "caption": "Coming soon: reading the two porosity curves together for lithology, shale and gas, where the curves cross over."
+    },
+    {
+      "id": "petro-porosity",
+      "tool": "petro_porosity",
+      "name": "Porosity",
+      "status": "coming-soon",
+      "position": [
+        66.5,
+        0,
+        -26.4
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "Coming soon: how much of a rock is pore space, and how logs and core measure it."
+    },
+    {
+      "id": "petro-permeability",
+      "tool": "petro_permeability",
+      "name": "Permeability",
+      "status": "coming-soon",
+      "position": [
+        71.5,
+        0,
+        -26.4
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "Coming soon: how easily fluids flow through the pores, from Darcy's experiment to core plugs."
+    },
+    {
+      "id": "petro-saturation",
+      "tool": "petro_saturation",
+      "name": "Water saturation",
+      "status": "coming-soon",
+      "position": [
+        76.5,
+        0,
+        -26.4
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "Coming soon: how much of the pore space holds water, and how much oil or gas."
+    },
+    {
+      "id": "petro-capillary",
+      "tool": "petro_capillary",
+      "name": "Capillary pressure",
+      "status": "coming-soon",
+      "position": [
+        81.5,
+        0,
+        -26.4
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "Coming soon: why water clings to small pores, and how saturation changes with height above the free water level."
+    },
+    {
+      "id": "petro-core",
+      "tool": "petro_core",
+      "name": "Core analysis",
+      "status": "coming-soon",
+      "position": [
+        70.0,
+        0,
+        -38.0
+      ],
+      "rotationY": 0,
+      "zone": "petrophysics",
+      "caption": "Coming soon: routine and special core analysis, and how core calibrates the logs."
+    },
+    {
+      "id": "petro-workflow",
+      "tool": "petro_workflow",
+      "name": "A petrophysical workflow",
+      "status": "coming-soon",
+      "position": [
+        81.5,
+        0,
+        -38.0
+      ],
+      "rotationY": 0,
+      "zone": "petrophysics",
+      "caption": "Coming soon: from raw logs to a full interpretation, step by step."
+    },
+    {
+      "id": "ai-linear",
+      "tool": "ailinear",
+      "name": "Linear regression",
+      "position": [
+        86.43,
+        0,
+        -6.81
+      ],
+      "rotationY": -38.1,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-linear",
+      "caption": "Fit a straight line through well-log data and see what the slope and the scatter mean.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-knn",
+      "tool": "aiknn",
+      "name": "k-nearest neighbours",
+      "position": [
+        85.31,
+        0,
+        -7.93
+      ],
+      "rotationY": -51.9,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-knn",
+      "caption": "Predict a rock's facies from the samples most like it. Change k and watch the boundaries move.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-kmeans",
+      "tool": "aikmeans",
+      "name": "k-means clustering",
+      "position": [
+        94.57,
+        0,
+        -6.81
+      ],
+      "rotationY": 38.1,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-kmeans",
+      "caption": "Group log samples without labels. Choose k, move the centres and see what the groups capture.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-outliers",
+      "tool": "aioutliers",
+      "name": "Outlier detection",
+      "position": [
+        95.69,
+        0,
+        -7.93
+      ],
+      "rotationY": 51.9,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-outliers",
+      "caption": "An isolation forest flags samples unlike the rest: bad hole, spikes, or rocks worth a second look.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-split",
+      "tool": "aisplit",
+      "name": "Train, validate, test",
+      "position": [
+        86.43,
+        0,
+        -17.19
+      ],
+      "rotationY": -141.9,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-split",
+      "caption": "Hold data back honestly. See how a careless split flatters a model.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-nn",
+      "tool": "ainn",
+      "name": "Neural networks",
+      "position": [
+        85.31,
+        0,
+        -16.07
+      ],
+      "rotationY": -128.1,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-nn",
+      "caption": "Build a small network, train it on log data, and watch it learn, or overfit.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-trees",
+      "tool": "aitrees",
+      "name": "Decision trees",
+      "position": [
+        94.57,
+        0,
+        -17.19
+      ],
+      "rotationY": 141.9,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-trees",
+      "caption": "Split the data with simple yes-or-no questions on the logs, and read the tree that results.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "ai-workbench",
+      "tool": "aiworkbench",
+      "name": "Machine-learning workbench",
+      "position": [
+        95.69,
+        0,
+        -16.07
+      ],
+      "rotationY": 128.1,
+      "zone": "ai",
+      "dressing": "none",
+      "effect": "ai-console",
+      "lab": "fit-workbench",
+      "caption": "Load a well, choose the inputs and the model, and compare the results side by side.",
+      "trigger": {
+        "size": [
+          1.5,
+          2.5,
+          1.7
+        ],
+        "offset": [
+          0,
+          1.25,
+          0.95
+        ]
+      }
+    },
+    {
+      "id": "geo-sedimentary",
+      "tool": "geo_sedimentary",
+      "name": "Sedimentary rocks",
+      "status": "coming-soon",
+      "position": [
+        66.22,
+        0,
+        -42.47
+      ],
+      "rotationY": -157.5,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: sandstone, shale and carbonate, how they form and why they hold oil, gas and water."
+    },
+    {
+      "id": "geo-environments",
+      "tool": "geo_environments",
+      "name": "Depositional environments",
+      "status": "coming-soon",
+      "position": [
+        72.23,
+        3.78,
+        -49.5
+      ],
+      "rotationY": -100,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: rivers, deltas, beaches, deserts and reefs, and the rocks each leaves behind."
+    },
+    {
+      "id": "geo-diagenesis",
+      "tool": "geo_diagenesis",
+      "name": "Diagenesis",
+      "status": "coming-soon",
+      "position": [
+        52.82,
+        3.78,
+        -51.2
+      ],
+      "rotationY": 90,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: how burial, cement and compaction change a sediment into a rock, and its pores with it."
+    },
+    {
+      "id": "geo-structure",
+      "tool": "geo_structure",
+      "name": "Structural geology",
+      "status": "coming-soon",
+      "position": [
+        59.37,
+        0,
+        -60.08
+      ],
+      "rotationY": 20,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: folds, faults and traps, where hydrocarbons gather."
+    },
+    {
+      "id": "geo-stratigraphy",
+      "tool": "geo_stratigraphy",
+      "name": "Stratigraphy and correlation",
+      "status": "coming-soon",
+      "position": [
+        53.15,
+        0,
+        -51.2
+      ],
+      "rotationY": 90,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: reading layers in time, and matching them from well to well."
+    },
+    {
+      "id": "geo-carbonates",
+      "tool": "geo_carbonates",
+      "name": "Carbonates",
+      "status": "coming-soon",
+      "position": [
+        57.59,
+        0,
+        -43.19
+      ],
+      "rotationY": 148,
+      "zone": "geolabs",
+      "dressing": "none",
+      "caption": "Coming soon: reefs, shells and lime mud, and their complex pores."
     }
   ],
   "zones": [
@@ -726,6 +1124,40 @@
         20.2,
         270
       ]
+    },
+    {
+      "id": "petrophysics",
+      "name": "Petrophysics hall · opening soon",
+      "colour": "#c9a04a",
+      "rect": [
+        64.0,
+        -39.2,
+        84.0,
+        -25.2
+      ],
+      "banner": [
+        63.0,
+        4.1,
+        -32.2,
+        90
+      ]
+    },
+    {
+      "id": "geolabs",
+      "name": "Geology",
+      "colour": "#8fae5a",
+      "rect": [
+        52.6,
+        -61.0,
+        72.6,
+        -41.4
+      ],
+      "banner": [
+        53.2,
+        4.6,
+        -46.0,
+        0
+      ]
     }
   ],
   "rooms": [
@@ -842,8 +1274,35 @@
       "rect": [
         78.8,
         -22.0,
-        98.8,
-        -2.0
+        108.8,
+        4.0
+      ]
+    },
+    {
+      "id": "petro",
+      "rect": [
+        56.4,
+        -40.0,
+        84.4,
+        -24.4
+      ]
+    },
+    {
+      "id": "centenary",
+      "rect": [
+        32.4,
+        -56.0,
+        50.8,
+        -40.4
+      ]
+    },
+    {
+      "id": "geology",
+      "rect": [
+        51.2,
+        -62.0,
+        74.0,
+        -40.4
       ]
     }
   ],
@@ -1003,6 +1462,57 @@
         78.6,
         -13.8,
         -10.2,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "grand",
+        "petro"
+      ],
+      "at": [
+        56.2,
+        -31.8,
+        -28.2,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "software",
+        "petro"
+      ],
+      "wall": "z",
+      "at": [
+        -24.2,
+        59.2,
+        62.8,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "grand",
+        "centenary"
+      ],
+      "wall": "z",
+      "at": [
+        -40.2,
+        45.8,
+        49.4,
+        3.4
+      ]
+    },
+    {
+      "rooms": [
+        "grand",
+        "geology"
+      ],
+      "wall": "z",
+      "at": [
+        -40.2,
+        51.4,
+        55.0,
         3.4
       ]
     }
