@@ -63,7 +63,7 @@
         "textures/oak_wood_planks_defined_diff_1k.jpg"
       ],
       "usedIn": [
-        "Main hall floor, also the east gallery, software history room, petrophysics hall and centenary gallery floors (src/engine/hall.ts, mat_hall_floor)",
+        "Main hall floor, also the east gallery, software history room and petrophysics hall floors (src/engine/hall.ts, mat_hall_floor); the centenary gallery floor at a darker tint (mat_cent_floor, the same maps)",
         "2K on desktop, 1K on the mobile memory tier"
       ],
       "notes": "oak_wood_planks_defined_diff_2k/1k.jpg (the maps in use since 13 Dec 2026) are the diffuse map made here with PIL: 18% less saturated, per-plank tone varied, seams darkened. Downloaded 12 Dec 2026."
@@ -171,7 +171,7 @@
         "textures/sandstone_blocks_08_arm_1k.jpg"
       ],
       "usedIn": [
-        "Grand hall walls (src/engine/hall.ts, mat_grand_wall)"
+        "Grand hall walls (src/engine/hall.ts, mat_grand_wall); the geology rotunda's pilasters, entablature and clerestory drum (the same material)"
       ],
       "notes": "Downloaded 10 Dec 2026."
     },
@@ -230,7 +230,8 @@
         "textures/metal009_010_arm_512.jpg"
       ],
       "usedIn": [
-        "Logging tool exhibits: shared tool metal material (src/effects/toolFinishes.ts), used by src/labs/logging-tools/exhibits/sondeBay.ts (gamma ray, neutron, resistivity and acoustic tools; scintillator and Geiger counter) and the density tool (src/labs/logging-tools/densityStation.ts)"
+        "Logging tool exhibits: shared tool metal material (src/effects/toolFinishes.ts), used by src/labs/logging-tools/exhibits/sondeBay.ts (gamma ray, neutron, resistivity and acoustic tools; scintillator and Geiger counter) and the density tool (src/labs/logging-tools/densityStation.ts)",
+        "Centenary gallery: frames, rails, picture lights and the brushed gold \"100\" (src/engine/centenaryRoom.ts, mat_centenary_metal)"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: metal009_soft_diff is the Color map at 50% contrast about its mean; metal009_010_arm packs Metal010's Roughness (red), Metal009's Roughness (green) and a full metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
     },
@@ -249,7 +250,8 @@
         "textures/metal009_010_arm_512.jpg"
       ],
       "usedIn": [
-        "Logging tool exhibits: the worn roughness variant (machined alloy steel, dark titanium) of the shared tool metal material (src/effects/toolFinishes.ts)"
+        "Logging tool exhibits: the worn roughness variant (machined alloy steel, dark titanium) of the shared tool metal material (src/effects/toolFinishes.ts)",
+        "Centenary gallery: worn variant on the antique brass (src/engine/centenaryRoom.ts)"
       ],
       "notes": "Only its Roughness map is used, packed in the red channel of metal009_010_arm (see Metal009). Downloaded 12 Dec 2026."
     },
@@ -273,6 +275,166 @@
         "Logging tool exhibits: shared tool coating material for rubber and paint (src/effects/toolFinishes.ts), used by the same exhibits"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: rubber004_arm packs full occlusion (red), the Roughness map (green) and zero metalness (blue); the _512 files are resized for the mobile tier. Its Color map is not used (the vertex colour gives each rubber or paint its colour)."
+    },
+    {
+      "id": "potted_plant_01",
+      "title": "Potted Plant 01",
+      "type": "model",
+      "source": "https://polyhaven.com/a/potted_plant_01",
+      "author": "Rico Cilliers",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/potted_plant_01; polyhaven.com/license allows any use, including commercial, without attribution (checked 12 Dec 2026)",
+      "files": [
+        "models/plant_potted_01.glb",
+        "models/plant_potted_01_512.glb"
+      ],
+      "usedIn": [
+        "Main hall potted plants, the entrance pair and three down the aisle (src/engine/furniture.ts)"
+      ],
+      "notes": "From the glTF 1K set (dl.polyhaven.org), downloaded 12 Dec 2026. Made here in Blender 5.2: decimated (leaves to 28%, pebbles to 8%, pot 60%, stem 50%; about 41 000 triangles from 176 000), the pot, pebbles and stem joined into one mesh, saved as GLB with WebP maps (roughness maps converted to RGB first). The _512 file has the maps resized to 512 for the mobile tier."
+    },
+    {
+      "id": "Granite002B",
+      "title": "Granite 002 B (honed granite)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Granite002B",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=Granite002B (\"Creative Commons CC0 license, making them free to use without attribution - even in commercial\"); ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/granite002b_black_diff_1k.jpg",
+        "textures/granite002b_black_diff_512.jpg",
+        "textures/granite002b_honed_arm_1k.jpg",
+        "textures/granite002b_honed_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Grand hall (Hall of Fame) sculpture plinths and lecterns: honed black granite (src/engine/grandHallSculptures.ts, mat_grand_sculpt_granite)",
+        "Centenary gallery: the centrepiece plinth and reading desk (src/engine/centenaryRoom.ts, mat_centenary_granite)"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with numpy and PIL: granite002b_black_diff is the Color map's luminance inverted (pale feldspar to dark ground, dark flecks to grey) and taken to a near-black linear albedo of about 0.035 to 0.135; granite002b_honed_arm packs full occlusion (red), the Roughness map at half its variation about 0.5 (green) and zero metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier. Its normal and displacement maps are not used."
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "title": "Kloofendal 48d Partly Cloudy (Pure Sky) HDRI",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "author": "Greg Zaal (original), Jarod Guest (pure sky edit) (Poly Haven)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 Universal shown on https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky; polyhaven.com/license (CC0) allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/kloofendal_48d_puresky_front.jpg",
+        "textures/kloofendal_48d_puresky_court.jpg"
+      ],
+      "usedIn": [
+        "Front garden sky dome outside the main entrance (src/engine/outdoors.ts via src/engine/skyHdri.ts)",
+        "Courtyard sky dome (src/engine/courtyard.ts via src/engine/skyHdri.ts)"
+      ],
+      "notes": "The 1K and 2K .hdr downloaded 12 Dec 2026; the 2K used. Made here with numpy and PIL: tone-mapped (exposure and a filmic curve) to an 8-bit JPEG and resampled onto each dome's own mapping (azimuth across, the domes' compressed elevation scale down), the HDRI's sun turned to the garden's sun azimuth (gardenPlants.ts SUN). kloofendal_48d_puresky_front.jpg is 2048 x 512 over 184 degrees about due west; kloofendal_48d_puresky_court.jpg is 4096 x 512 over the full circle. Uploaded at half size on the mobile tier. Not used for lighting: the reflection environment stays public/env/hall.env."
+    },
+    {
+      "id": "grey_tiles",
+      "title": "Grey Tiles (concrete paving flags)",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/grey_tiles",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 Universal shown on https://polyhaven.com/a/grey_tiles; polyhaven.com/license (CC0) allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/grey_tiles_concrete_diff_1k.jpg",
+        "textures/grey_tiles_concrete_diff_512.jpg"
+      ],
+      "usedIn": [
+        "Front garden forecourt and path paving outside the main entrance (src/engine/outdoors.ts, mat_outdoor_paving)"
+      ],
+      "notes": "Diffuse map, 1K and 2K downloaded 12 Dec 2026; the 2K used. Made here with numpy and PIL: chroma cut to 25% (grey concrete), normalised to a mean of 0.5 linear with contrast 1.15 so the vertex colours set the tone; _1k is 1024 square, _512 the same resized (Lanczos) for the mobile tier. One repeat is laid at 2.2 m (four 550 mm flags). Its normal and roughness maps are not used (the garden is unlit)."
+    },
+    {
+      "id": "Grass001",
+      "title": "Grass 001",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 shown on https://ambientcg.com/view?id=Grass001 (\"Creative Commons CC0 license\"); ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/grass001_detail_1k.jpg",
+        "textures/grass001_detail_512.jpg"
+      ],
+      "usedIn": [
+        "Front garden lawn and meadow outside the main entrance (src/engine/outdoors.ts, mat_outdoor_lawn)"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with numpy and PIL: the Color map normalised to a mean of 0.5 linear at 85% contrast, so the vertex colours' lawn-to-meadow drift and dry and lush patches set the colour; _512 resized (Lanczos) for the mobile tier. One repeat is laid at 2.5 m. Its normal, roughness and displacement maps are not used."
+    },
+    {
+      "id": "LeafSet009",
+      "title": "Leaf Set 009",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=LeafSet009",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 shown on https://ambientcg.com/view?id=LeafSet009 (\"Creative Commons CC0 license\"); ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/leafset009_clusters_1k.png",
+        "textures/leafset009_clusters_512.png"
+      ],
+      "usedIn": [
+        "Leaf-cluster cards of the garden trees, shrubs and hedges outside the main entrance and in the courtyard (src/engine/gardenPlants.ts leafAtlas, used by outdoors.ts and courtyard.ts)"
+      ],
+      "notes": "From the 2K-JPG set, downloaded 12 Dec 2026. Made here with numpy and PIL: single leaves cut out with the set's opacity map and composed into two spray tiles side by side (small pointed leaves on twigs; broad leaves), made pale and nearly neutral so the vertex colours set each species' green, with a hard alpha for alpha testing. _1k is 1024 x 512; _512 is 512 x 256 for the mobile tier."
+    },
+    {
+      "id": "floor_tiles_02",
+      "title": "Floor Tiles 02",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/floor_tiles_02",
+      "author": "Rob Tuytel",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0: Poly Haven publishes every asset under CC0 (polyhaven.com/license allows any use, including commercial); asset and author from the Poly Haven API (checked 12 Dec 2026)",
+      "files": [
+        "textures/floor_tiles_02_diff_1k.jpg",
+        "textures/floor_tiles_02_diff_2k.jpg",
+        "textures/floor_tiles_02_nor_gl_1k.jpg",
+        "textures/floor_tiles_02_nor_gl_2k.jpg",
+        "textures/floor_tiles_02_arm_1k.jpg",
+        "textures/floor_tiles_02_arm_2k.jpg"
+      ],
+      "usedIn": [
+        "Grand hall (Hall of Fame) floor: honed limestone flags (src/engine/hall.ts); the geology rotunda has its own terrazzo since 13 December 2026 (src/engine/terrazzoFloor.ts, drawn in code)"
+      ],
+      "notes": "Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "trex_skeleton_rigsters",
+      "title": "Tyrannosaurus Rex skeleton (photogrammetry scan of a cast)",
+      "type": "model",
+      "source": "https://sketchfab.com/3d-models/tyrannosaurus-rex-skeleton-77e21c4e5d65468bbe11780ae0557b95",
+      "author": "Rigsters (rigsters.com)",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC BY 4.0 (\"CC Attribution: Author must be credited. Commercial use is allowed.\") shown for the model on its Sketchfab page (sketchfab.com/3d-models/tyrannosaurus-rex-skeleton-77e21c4e5d65468bbe11780ae0557b95, and the Sketchfab API's licence field), and CC BY 4.0 on the Wikimedia Commons file page the STL was downloaded from (commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_skeleton.stl, author Rigsters, source that Sketchfab page); both checked 12 Dec 2026. Attribution is given in public/CREDITS.md, on the rotunda's plaque and in its info card.",
+      "files": [
+        "models/trex_skeleton_scan.glb",
+        "models/trex_skeleton_scan_50k.glb"
+      ],
+      "usedIn": [
+        "Geology rotunda: the mounted T. rex skeleton on the central plinth (src/engine/geologyRotunda.ts, src/labs/geology/rexScan.ts)"
+      ],
+      "notes": "Downloaded 12 Dec 2026 as the binary STL on Wikimedia Commons (upload.wikimedia.org/wikipedia/commons/4/46/Tyrannosaurus_rex_skeleton.stl, 12.5 MB, 250 194 triangles, geometry only); Sketchfab's own download needs an account. A scan of a replica (cast) on display at Knuthenborg Safaripark, Denmark; the specimen it was cast from is not recorded. Made here in Blender 5.2: aligned (trunk along +x), scaled by 0.4195 so the tibia is about 1.15-1.2 m and the skull about 1.4 m (12.0 m snout to tail tip), 22 loose scan fragments removed, decimated to 200 000 triangles (and 50 000 for the mobile tier), and a fossil-bone colour baked into the vertex colours (Cycles ambient occlusion, worn edges from surface convexity, mottled browns from 3D noise; the 50k file takes each vertex's colour from the nearest 200k vertex). No textures. Not Meshopt-compressed: glTF-Transform is not installed and Babylon would fetch the Meshopt decoder from its CDN. The Smithsonian's 'Tyrannosaurus and Triceratops' scan (USNM 555000) was checked first and not used: its licence could not be confirmed (the item page is behind a bot check, and the scan is not in the Smithsonian Open Access CC0 data, unlike the separate Triceratops scan)."
     }
   ]
 }
