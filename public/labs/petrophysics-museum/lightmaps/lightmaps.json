@@ -1,10 +1,10 @@
 {
   "atlas": "lightmaps/lm_hall.webp",
-  "scale": 3.8667168617248535,
+  "scale": 3.9830963611602783,
   "meshes": [
     "hall_static"
   ],
   "baked": true,
   "size": 2048,
-  "samples": 256
+  "samples": 512
 }

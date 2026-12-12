@@ -6,10 +6,17 @@ Every third-party asset in this site, with its source and licence. CC0 assets ne
 | --- | --- | --- | --- | --- | --- |
 | `env/museum_of_ethnography_1k.hdr` | Museum of Ethnography (HDRI) | Oliksiy Yakovlyev | Poly Haven, polyhaven.com/a/museum_of_ethnography | CC0 | 29 Nov 2026 |
 | `textures/smooth_concrete_floor_*_1k.jpg` | Smooth Concrete Floor (diffuse, OpenGL normal, AO/rough/metal) | Dimitrios Savva | Poly Haven, polyhaven.com/a/smooth_concrete_floor | CC0 | 29 Nov 2026 |
-| `textures/laminate_floor_02_*_1k.jpg` | Laminate Floor 02 (diffuse, OpenGL normal, AO/rough/metal) | Dario Barresi, Charlotte Baglioni | Poly Haven, polyhaven.com/a/laminate_floor_02 | CC0 | 29 Nov 2026 |
+| `textures/laminate_floor_02_*_1k.jpg` | Laminate Floor 02 (diffuse, OpenGL normal, AO/rough/metal); no longer used since 12 Dec 2026 | Dario Barresi, Charlotte Baglioni | Poly Haven, polyhaven.com/a/laminate_floor_02 | CC0 | 29 Nov 2026 |
 | `textures/oak_veneer_01_*_1k.jpg` | Oak Veneer 01 (diffuse, OpenGL normal, AO/rough/metal) | Jenelle van Heerden | Poly Haven, polyhaven.com/a/oak_veneer_01 | CC0 | 29 Nov 2026 |
 | `textures/grey_plaster_*_1k.jpg` | Grey Plaster (diffuse, OpenGL normal, AO/rough/metal) | Rob Tuytel | Poly Haven, polyhaven.com/a/grey_plaster | CC0 | 29 Nov 2026 |
 | `textures/sandstone_blocks_08_*_1k.jpg` | Sandstone Blocks 08 (diffuse, OpenGL normal, AO/rough/metal) | Rob Tuytel | Poly Haven, polyhaven.com/a/sandstone_blocks_08 | CC0 | 10 Dec 2026 |
+| `textures/white_plaster_02_*_1k.jpg` | White Plaster 02 (diffuse, OpenGL normal, AO/rough/metal): main hall ceiling | Rob Tuytel | Poly Haven, polyhaven.com/a/white_plaster_02 | CC0 | 12 Dec 2026 |
+| `textures/painted_plaster_wall_*_1k.jpg` | Painted Plaster Wall (diffuse, OpenGL normal, AO/rough/metal): main hall walls | Amal Kumar | Poly Haven, polyhaven.com/a/painted_plaster_wall | CC0 | 12 Dec 2026 |
+| `textures/oak_wood_planks_*_2k.jpg`, `textures/oak_wood_planks_*_1k.jpg` | Oak Wood Planks (diffuse, OpenGL normal, AO/rough/metal): main hall floor (1K on phones and tablets) | Dimitrios Savva | Poly Haven, polyhaven.com/a/oak_wood_planks | CC0 | 12 Dec 2026 |
+| `textures/dark_wood_*_1k.jpg` | Dark Wood (diffuse, OpenGL normal, AO/rough/metal): main hall skirting | Dario Barresi, Dimitrios Savva, Rico Cilliers | Poly Haven, polyhaven.com/a/dark_wood | CC0 | 12 Dec 2026 |
+| `textures/metal009_*_1k.jpg`, `textures/metal009_*_512.jpg` | Metal 009, brushed steel (diffuse, OpenGL normal, roughness): logging tool metal | Lennart Demes | ambientCG, ambientcg.com/view?id=Metal009 | CC0 | 12 Dec 2026 |
+| `textures/metal009_010_arm_*.jpg` (red channel) | Metal 010, worn brushed steel (roughness only): logging tool alloy and titanium | Lennart Demes | ambientCG, ambientcg.com/view?id=Metal010 | CC0 | 12 Dec 2026 |
+| `textures/rubber004_*_1k.jpg`, `textures/rubber004_*_512.jpg` | Rubber 004 (OpenGL normal, roughness): logging tool rubber and paint | Lennart Demes | ambientCG, ambientcg.com/view?id=Rubber004 | CC0 | 12 Dec 2026 |
 
 ## Wall pictures (`pictures/pictures_atlas.jpg`)
 
@@ -30,7 +37,9 @@ Built by `scripts/build-pictures.py`. Each photo's credit is also shown on its l
 
 The CC BY-SA licences: https://creativecommons.org/licenses/by-sa/3.0/ and https://creativecommons.org/licenses/by-sa/4.0/
 
-Modified here: `smooth_concrete_floor_grey_diff_1k.jpg` and `grey_plaster_neutral_diff_1k.jpg` are the diffuse maps above converted to neutral grey (luminance kept, colour removed) for the gallery palette.
+Modified here: `smooth_concrete_floor_grey_diff_1k.jpg` and `grey_plaster_neutral_diff_1k.jpg` are the diffuse maps above converted to neutral grey (luminance kept, colour removed) for the gallery palette. `white_plaster_02_soft_diff_1k.jpg` is White Plaster 02's diffuse map at 35% contrast about its mean, so the ceiling reads as smooth paint. `metal009_soft_diff_*.jpg` is Metal 009's colour map at 50% contrast about its mean. `metal009_010_arm_*.jpg` packs Metal 010's roughness (red), Metal 009's roughness (green) and full metalness (blue); `rubber004_arm_*.jpg` packs full occlusion, Rubber 004's roughness and zero metalness. The `_512` maps are the 1K maps resized, for phones and tablets.
+
+Every third-party asset is also listed, one entry per asset, in `assets.json` (a register for the attributions shown in the museum).
 
 Built in code (no third-party source): the rock column textures, the depth scale and all UI.
 

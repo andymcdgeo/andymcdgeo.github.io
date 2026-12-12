@@ -1,0 +1,278 @@
+{
+  "description": "Register of third-party assets in this site, for attribution in the museum. One entry per asset; `files` are paths under public/. Derived files (made here from an asset) are listed with their source asset and noted in `notes`. See also public/CREDITS.md. `commercialUse` is true only where the licence was checked and allows commercial use; `licenceVerified` records where and when.",
+  "assets": [
+    {
+      "id": "white_plaster_02",
+      "title": "White Plaster 02",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/white_plaster_02",
+      "author": "Rob Tuytel",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/white_plaster_02; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/white_plaster_02_diff_1k.jpg",
+        "textures/white_plaster_02_soft_diff_1k.jpg",
+        "textures/white_plaster_02_nor_gl_1k.jpg",
+        "textures/white_plaster_02_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Main hall ceiling: 7% of the diffuse map's variation in the painted panels (src/engine/ceilingPanels.ts)"
+      ],
+      "notes": "white_plaster_02_soft_diff_1k.jpg (the diffuse map at 35% contrast about its mean, made here with PIL), the normal map and the arm map were used on the ceiling on 12 Dec 2026 only and are no longer loaded. Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "painted_plaster_wall",
+      "title": "Painted Plaster Wall",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/painted_plaster_wall",
+      "author": "Amal Kumar",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/painted_plaster_wall; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/painted_plaster_wall_diff_1k.jpg",
+        "textures/painted_plaster_wall_nor_gl_1k.jpg",
+        "textures/painted_plaster_wall_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Main hall walls (src/engine/hall.ts, mat_hall_wall)"
+      ],
+      "notes": "Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "oak_wood_planks",
+      "title": "Oak Wood Planks",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/oak_wood_planks",
+      "author": "Dimitrios Savva",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/oak_wood_planks; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/oak_wood_planks_diff_2k.jpg",
+        "textures/oak_wood_planks_nor_gl_2k.jpg",
+        "textures/oak_wood_planks_arm_2k.jpg",
+        "textures/oak_wood_planks_diff_1k.jpg",
+        "textures/oak_wood_planks_nor_gl_1k.jpg",
+        "textures/oak_wood_planks_arm_1k.jpg",
+        "textures/oak_wood_planks_defined_diff_2k.jpg",
+        "textures/oak_wood_planks_defined_diff_1k.jpg"
+      ],
+      "usedIn": [
+        "Main hall floor, also the east gallery, software history room, petrophysics hall and centenary gallery floors (src/engine/hall.ts, mat_hall_floor)",
+        "2K on desktop, 1K on the mobile memory tier"
+      ],
+      "notes": "oak_wood_planks_defined_diff_2k/1k.jpg (the maps in use since 13 Dec 2026) are the diffuse map made here with PIL: 18% less saturated, per-plank tone varied, seams darkened. Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "dark_wood",
+      "title": "Dark Wood",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/dark_wood",
+      "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/dark_wood; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/dark_wood_diff_1k.jpg",
+        "textures/dark_wood_nor_gl_1k.jpg",
+        "textures/dark_wood_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Main hall skirting boards (src/engine/hall.ts, mat_hall_skirting)"
+      ],
+      "notes": "Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "oak_veneer_01",
+      "title": "Oak Veneer 01",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/oak_veneer_01",
+      "author": "Jenelle van Heerden",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/oak_veneer_01; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/oak_veneer_01_diff_1k.jpg",
+        "textures/oak_veneer_01_nor_gl_1k.jpg",
+        "textures/oak_veneer_01_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Doors and door frames (src/engine/hall.ts, mat_hall_door, mat_hall_trim)",
+        "Benches and furniture (src/engine/furniture.ts)",
+        "Geology rotunda cabinets (src/engine/geologyRotunda.ts)",
+        "Bay dressing (src/stations/bayDressing.ts)"
+      ],
+      "notes": "Downloaded 29 Nov 2026."
+    },
+    {
+      "id": "grey_plaster",
+      "title": "Grey Plaster",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/grey_plaster",
+      "author": "Rob Tuytel",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/grey_plaster; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/grey_plaster_diff_1k.jpg",
+        "textures/grey_plaster_neutral_diff_1k.jpg",
+        "textures/grey_plaster_nor_gl_1k.jpg",
+        "textures/grey_plaster_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Painted walls and ceilings of the side rooms (src/engine/hall.ts, painted())",
+        "Grey-box hall walls (src/engine/hall.ts)",
+        "Bay dressing relief (src/stations/bayDressing.ts)"
+      ],
+      "notes": "grey_plaster_neutral_diff_1k.jpg is the diffuse map converted to neutral grey (luminance kept), made here. Downloaded 29 Nov 2026."
+    },
+    {
+      "id": "smooth_concrete_floor",
+      "title": "Smooth Concrete Floor",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/smooth_concrete_floor",
+      "author": "Dimitrios Savva",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/smooth_concrete_floor; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/smooth_concrete_floor_diff_1k.jpg",
+        "textures/smooth_concrete_floor_grey_diff_1k.jpg",
+        "textures/smooth_concrete_floor_nor_gl_1k.jpg",
+        "textures/smooth_concrete_floor_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Grand hall and geology hall floors; grey-box hall floor (src/engine/hall.ts)"
+      ],
+      "notes": "smooth_concrete_floor_grey_diff_1k.jpg is the diffuse map converted to neutral grey (luminance kept), made here. Downloaded 29 Nov 2026."
+    },
+    {
+      "id": "sandstone_blocks_08",
+      "title": "Sandstone Blocks 08",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/sandstone_blocks_08",
+      "author": "Rob Tuytel",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/sandstone_blocks_08; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/sandstone_blocks_08_diff_1k.jpg",
+        "textures/sandstone_blocks_08_nor_gl_1k.jpg",
+        "textures/sandstone_blocks_08_arm_1k.jpg"
+      ],
+      "usedIn": [
+        "Grand hall walls (src/engine/hall.ts, mat_grand_wall)"
+      ],
+      "notes": "Downloaded 10 Dec 2026."
+    },
+    {
+      "id": "laminate_floor_02",
+      "title": "Laminate Floor 02",
+      "type": "texture",
+      "source": "https://polyhaven.com/a/laminate_floor_02",
+      "author": "Dario Barresi, Charlotte Baglioni",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/laminate_floor_02; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "textures/laminate_floor_02_diff_1k.jpg",
+        "textures/laminate_floor_02_nor_gl_1k.jpg",
+        "textures/laminate_floor_02_arm_1k.jpg"
+      ],
+      "usedIn": [],
+      "notes": "The main hall floor until 12 Dec 2026, replaced by oak_wood_planks; no longer used and can be removed. Downloaded 29 Nov 2026."
+    },
+    {
+      "id": "museum_of_ethnography",
+      "title": "Museum of Ethnography (HDRI)",
+      "type": "image",
+      "source": "https://polyhaven.com/a/museum_of_ethnography",
+      "author": "Oliksiy Yakovlyev",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/museum_of_ethnography; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
+      "files": [
+        "env/museum_of_ethnography_1k.hdr"
+      ],
+      "usedIn": [
+        "Scene environment lighting (src/main.ts, src/engine/environment.ts)"
+      ],
+      "notes": "Downloaded 29 Nov 2026."
+    },
+    {
+      "id": "Metal009",
+      "title": "Metal 009 (brushed steel)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Metal009",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=Metal009; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 12 Dec 2026)",
+      "files": [
+        "textures/metal009_soft_diff_1k.jpg",
+        "textures/metal009_soft_diff_512.jpg",
+        "textures/metal009_nor_gl_1k.jpg",
+        "textures/metal009_nor_gl_512.jpg",
+        "textures/metal009_010_arm_1k.jpg",
+        "textures/metal009_010_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Logging tool exhibits: shared tool metal material (src/effects/toolFinishes.ts), used by src/labs/logging-tools/exhibits/sondeBay.ts (gamma ray, neutron, resistivity and acoustic tools; scintillator and Geiger counter) and the density tool (src/labs/logging-tools/densityStation.ts)"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: metal009_soft_diff is the Color map at 50% contrast about its mean; metal009_010_arm packs Metal010's Roughness (red), Metal009's Roughness (green) and a full metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
+    },
+    {
+      "id": "Metal010",
+      "title": "Metal 010 (brushed steel, worn)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Metal010",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=Metal010; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 12 Dec 2026)",
+      "files": [
+        "textures/metal009_010_arm_1k.jpg",
+        "textures/metal009_010_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Logging tool exhibits: the worn roughness variant (machined alloy steel, dark titanium) of the shared tool metal material (src/effects/toolFinishes.ts)"
+      ],
+      "notes": "Only its Roughness map is used, packed in the red channel of metal009_010_arm (see Metal009). Downloaded 12 Dec 2026."
+    },
+    {
+      "id": "Rubber004",
+      "title": "Rubber 004",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rubber004",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=Rubber004; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 12 Dec 2026)",
+      "files": [
+        "textures/rubber004_nor_gl_1k.jpg",
+        "textures/rubber004_nor_gl_512.jpg",
+        "textures/rubber004_arm_1k.jpg",
+        "textures/rubber004_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Logging tool exhibits: shared tool coating material for rubber and paint (src/effects/toolFinishes.ts), used by the same exhibits"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: rubber004_arm packs full occlusion (red), the Roughness map (green) and zero metalness (blue); the _512 files are resized for the mobile tier. Its Color map is not used (the vertex colour gives each rubber or paint its colour)."
+    }
+  ]
+}
