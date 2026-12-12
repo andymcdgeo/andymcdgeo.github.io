@@ -1,0 +1,35 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{$s as t,Qs as n,ec as r,ig as i,rg as a,tc as o}from"./index-BT12T_OK.js";var s,c,l,u;e((()=>{i(),o(),t(),s=`selectionPixelShader`,c=`#ifdef INSTANCES
+flat varying vSelectionId: f32;
+#else
+uniform selectionId: f32;
+#endif
+#ifdef STORE_CAMERASPACE_Z
+varying vViewPosZ: f32;
+#else
+varying vDepthMetric: f32;
+#endif
+#ifdef ALPHATEST
+varying vUV: vec2f;var diffuseSamplerSampler: sampler;var diffuseSampler: texture_2d<f32>;
+#endif
+#include<clipPlaneFragmentDeclaration>
+#define CUSTOM_FRAGMENT_DEFINITIONS
+@fragment
+fn main(input: FragmentInputs)->FragmentOutputs {
+#define CUSTOM_FRAGMENT_MAIN_BEGIN
+#include<clipPlaneFragment>
+#ifdef ALPHATEST
+if (textureSample(diffuseSampler,diffuseSamplerSampler,fragmentInputs.vUV).a<0.4) {discard;}
+#endif
+#ifdef INSTANCES
+var id: f32=fragmentInputs.vSelectionId;
+#else
+var id: f32=uniforms.selectionId;
+#endif
+#ifdef STORE_CAMERASPACE_Z
+fragmentOutputs.color=vec4(id,fragmentInputs.vViewPosZ,0.0,1.0);
+#else
+fragmentOutputs.color=vec4(id,fragmentInputs.vDepthMetric,0.0,1.0);
+#endif
+#define CUSTOM_FRAGMENT_MAIN_END
+}
+`,a.ShadersStoreWGSL[s]||(a.ShadersStoreWGSL[s]=c),l=[r,n];for(let e of l)a.IncludesShadersStoreWGSL[e.name]||(a.IncludesShadersStoreWGSL[e.name]=e.shader);u={name:s,shader:c}}))();export{u as selectionPixelShaderWGSL};

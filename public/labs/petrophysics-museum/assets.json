@@ -64,6 +64,7 @@
       ],
       "usedIn": [
         "Main hall floor, also the east gallery, software history room and petrophysics hall floors (src/engine/hall.ts, mat_hall_floor); the centenary gallery floor at a darker tint (mat_cent_floor, the same maps)",
+        "Geology rotunda: the gallery walkway's boards (src/engine/geologyRotunda.ts, mat_geo_deck_planks, 1K maps)",
         "2K on desktop, 1K on the mobile memory tier"
       ],
       "notes": "oak_wood_planks_defined_diff_2k/1k.jpg (the maps in use since 13 Dec 2026) are the diffuse map made here with PIL: 18% less saturated, per-plank tone varied, seams darkened. Downloaded 12 Dec 2026."
@@ -84,7 +85,8 @@
         "textures/dark_wood_arm_1k.jpg"
       ],
       "usedIn": [
-        "Main hall skirting boards (src/engine/hall.ts, mat_hall_skirting)"
+        "Main hall skirting boards (src/engine/hall.ts, mat_hall_skirting)",
+        "Geology rotunda: the door leaves and their linings and architraves (src/engine/hall.ts, mat_geol_door and mat_geol_door_trim)"
       ],
       "notes": "Downloaded 12 Dec 2026."
     },
@@ -313,7 +315,8 @@
       ],
       "usedIn": [
         "Grand hall (Hall of Fame) sculpture plinths and lecterns: honed black granite (src/engine/grandHallSculptures.ts, mat_grand_sculpt_granite)",
-        "Centenary gallery: the centrepiece plinth and reading desk (src/engine/centenaryRoom.ts, mat_centenary_granite)"
+        "Centenary gallery: the centrepiece plinth and reading desk (src/engine/centenaryRoom.ts, mat_centenary_granite)",
+        "Geology rotunda: the T. rex plinth (src/engine/geologyRotunda.ts, mat_geo_granite)"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with numpy and PIL: granite002b_black_diff is the Color map's luminance inverted (pale feldspar to dark ground, dark flecks to grey) and taken to a near-black linear albedo of about 0.035 to 0.135; granite002b_honed_arm packs full occlusion (red), the Roughness map at half its variation about 0.5 (green) and zero metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier. Its normal and displacement maps are not used."
     },
