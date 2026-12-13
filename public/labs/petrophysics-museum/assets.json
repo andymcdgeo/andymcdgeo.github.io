@@ -234,7 +234,8 @@
       ],
       "usedIn": [
         "Logging tool exhibits: shared tool metal material (src/effects/toolFinishes.ts), used by src/labs/logging-tools/exhibits/sondeBay.ts (gamma ray, neutron, resistivity and acoustic tools; scintillator and Geiger counter) and the density tool (src/labs/logging-tools/densityStation.ts)",
-        "Centenary gallery: frames, rails, picture lights and the brushed gold \"100\" (src/engine/centenaryRoom.ts, mat_centenary_metal)"
+        "Centenary gallery: frames, rails, picture lights and the brushed gold \"100\" (src/engine/centenaryRoom.ts, mat_centenary_metal)",
+        "Courtyard drilling rig: bare and galvanised steel, drill pipe and casing (src/engine/rigMaterials.ts, mat_rig_steel)"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: metal009_soft_diff is the Color map at 50% contrast about its mean; metal009_010_arm packs Metal010's Roughness (red), Metal009's Roughness (green) and a full metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
     },
@@ -275,7 +276,8 @@
         "textures/rubber004_arm_512.jpg"
       ],
       "usedIn": [
-        "Logging tool exhibits: shared tool coating material for rubber and paint (src/effects/toolFinishes.ts), used by the same exhibits"
+        "Logging tool exhibits: shared tool coating material for rubber and paint (src/effects/toolFinishes.ts), used by the same exhibits",
+        "Courtyard drilling rig: hoses and black parts (src/engine/rigMaterials.ts, mat_rig_rubber)"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: rubber004_arm packs full occlusion (red), the Roughness map (green) and zero metalness (blue); the _512 files are resized for the mobile tier. Its Color map is not used (the vertex colour gives each rubber or paint its colour)."
     },
@@ -375,7 +377,8 @@
         "textures/grass001_detail_512.jpg"
       ],
       "usedIn": [
-        "Front garden lawn and meadow outside the main entrance (src/engine/outdoors.ts, mat_outdoor_lawn)"
+        "Front garden lawn and meadow outside the main entrance (src/engine/outdoors.ts, mat_outdoor_lawn)",
+        "Courtyard lawn (src/engine/courtyard.ts, mat_courtyard_lawn)"
       ],
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with numpy and PIL: the Color map normalised to a mean of 0.5 linear at 85% contrast, so the vertex colours' lawn-to-meadow drift and dry and lush patches set the colour; _512 resized (Lanczos) for the mobile tier. One repeat is laid at 2.5 m. Its normal, roughness and displacement maps are not used."
     },
@@ -439,6 +442,75 @@
         "Geology rotunda: the mounted T. rex skeleton on the central plinth (src/engine/geologyRotunda.ts, src/labs/geology/rexScan.ts)"
       ],
       "notes": "Downloaded 12 Dec 2026 as the binary STL on Wikimedia Commons (upload.wikimedia.org/wikipedia/commons/4/46/Tyrannosaurus_rex_skeleton.stl, 12.5 MB, 250 194 triangles, geometry only); Sketchfab's own download needs an account. A scan of a replica (cast) on display at Knuthenborg Safaripark, Denmark; the specimen it was cast from is not recorded. Made here in Blender 5.2: aligned (trunk along +x), scaled by 0.4195 so the tibia is about 1.15-1.2 m and the skull about 1.4 m (12.0 m snout to tail tip), 22 loose scan fragments removed, decimated to 200 000 triangles (and 50 000 for the mobile tier), and a fossil-bone colour baked into the vertex colours (Cycles ambient occlusion, worn edges from surface convexity, mottled browns from 3D noise; the 50k file takes each vertex's colour from the nearest 200k vertex). No textures. On 12 Dec 2026 the ribs and neck ribs, which the scan left needle-thin with pointed ends, were thickened: vertices where the bone is under 8 cm through moved out along their normals by up to 2 cm, more the thinner the bone (not the skull, hips, limbs or tail). Not Meshopt-compressed: glTF-Transform is not installed and Babylon would fetch the Meshopt decoder from its CDN. The Smithsonian's 'Tyrannosaurus and Triceratops' scan (USNM 555000) was checked first and not used: its licence could not be confirmed (the item page is behind a bot check, and the scan is not in the Smithsonian Open Access CC0 data, unlike the separate Triceratops scan)."
+    },
+    {
+      "id": "PaintedMetal012",
+      "title": "Painted Metal 012 (white paint, scuffed)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=PaintedMetal012",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=PaintedMetal012; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 13 Dec 2026)",
+      "files": [
+        "textures/paintedmetal012_tint_diff_1k.jpg",
+        "textures/paintedmetal012_tint_diff_512.jpg",
+        "textures/paintedmetal012_nor_gl_1k.jpg",
+        "textures/paintedmetal012_nor_gl_512.jpg",
+        "textures/paintedmetal012_arm_1k.jpg",
+        "textures/paintedmetal012_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Courtyard drilling rig: painted steel of the substructure, derrick, cabins, tanks and rails (src/engine/rigMaterials.ts, mat_rig_paint); the vertex colour gives each part its paint colour"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 13 Dec 2026. Made here with PIL: paintedmetal012_tint_diff is the Color map divided by its median paint colour (so paint is white), with the chips and rust reduced to 22% and the remaining streaks and scuffs to 55%; paintedmetal012_arm packs full occlusion (red), the Roughness map compressed to 0.42-0.58 (green) and zero metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
+    },
+    {
+      "id": "DiamondPlate008C",
+      "title": "Diamond Plate 008 C (steel chequer plate)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=DiamondPlate008C",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=DiamondPlate008C; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 13 Dec 2026)",
+      "files": [
+        "textures/diamondplate008c_diff_1k.jpg",
+        "textures/diamondplate008c_diff_512.jpg",
+        "textures/diamondplate008c_nor_gl_1k.jpg",
+        "textures/diamondplate008c_nor_gl_512.jpg",
+        "textures/diamondplate008c_arm_1k.jpg",
+        "textures/diamondplate008c_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Courtyard drilling rig: chequer plate of the drill floor, catwalk and landings (src/engine/rigMaterials.ts, mat_rig_plate)"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 13 Dec 2026. Made here with PIL: diamondplate008c_arm packs the AmbientOcclusion (red), Roughness (green) and Metalness (blue) maps; the _512 files are resized for the mobile tier. The material uses a fixed metalness, not the map's."
+    },
+    {
+      "id": "Gravel040",
+      "title": "Gravel 040 (fine grey gravel)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Gravel040",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "CC0 1.0 shown on https://ambientcg.com/view?id=Gravel040; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 13 Dec 2026)",
+      "files": [
+        "textures/gravel040_diff_1k.jpg",
+        "textures/gravel040_diff_512.jpg",
+        "textures/gravel040_nor_gl_1k.jpg",
+        "textures/gravel040_nor_gl_512.jpg",
+        "textures/gravel040_arm_1k.jpg",
+        "textures/gravel040_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Courtyard: the crushed stone of the rig's pad (src/engine/rigMaterials.ts, mat_rig_gravel)"
+      ],
+      "notes": "From the 1K-JPG set, downloaded 13 Dec 2026. Made here with PIL: gravel040_arm packs the AmbientOcclusion (red) and Roughness (green) maps with zero metalness (blue); the _512 files are resized for the mobile tier. Brightened in the material (the set is a dark wet grey)."
     }
   ]
 }
