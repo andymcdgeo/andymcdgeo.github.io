@@ -570,6 +570,122 @@
         "Courtyard: the crushed stone of the rig's pad (src/engine/rigMaterials.ts, mat_rig_gravel)"
       ],
       "notes": "From the 1K-JPG set, downloaded 13 Dec 2026. Made here with PIL: gravel040_arm packs the AmbientOcclusion (red) and Roughness (green) maps with zero metalness (blue); the _512 files are resized for the mobile tier. Brightened in the material (the set is a dark wet grey)."
+    },
+    {
+      "id": "Rock029",
+      "title": "Rock 029 (orange-brown rock face)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rock029",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; Rock029 downloaded from https://ambientcg.com/get?file=Rock029_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/rock029_lit_1k.jpg",
+        "textures/rock029_lit_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the sandstone beds in the cabin's rock windows (src/engine/wellDescent.ts, drawRock)"
+      ],
+      "notes": "modified: the set's Color map with side lighting baked in from its NormalGL and AmbientOcclusion maps, because the ride's walls are unlit; the _512 map is the 1K map resized. Stands in for the rock type by look only: it is not a photograph of that rock"
+    },
+    {
+      "id": "Rock061",
+      "title": "Rock 061 (bedded brown-grey rock)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rock061",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; Rock061 downloaded from https://ambientcg.com/get?file=Rock061_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/rock061_lit_1k.jpg",
+        "textures/rock061_lit_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the shale beds in the cabin's rock windows (src/engine/wellDescent.ts, drawRock)"
+      ],
+      "notes": "modified: the set's Color map with side lighting baked in from its NormalGL and AmbientOcclusion maps, because the ride's walls are unlit; the _512 map is the 1K map resized. Stands in for the rock type by look only: it is not a photograph of that rock"
+    },
+    {
+      "id": "Rock035",
+      "title": "Rock 035 (black rock)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rock035",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; Rock035 downloaded from https://ambientcg.com/get?file=Rock035_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/rock035_lit_1k.jpg",
+        "textures/rock035_lit_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the coal in the cabin's rock windows (src/engine/wellDescent.ts, drawRock)"
+      ],
+      "notes": "modified: the set's Color map with side lighting baked in from its NormalGL and AmbientOcclusion maps, because the ride's walls are unlit; the _512 map is the 1K map resized. Stands in for the rock type by look only: it is not a photograph of that rock"
+    },
+    {
+      "id": "Rock018",
+      "title": "Rock 018 (pale cream rock)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rock018",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; Rock018 downloaded from https://ambientcg.com/get?file=Rock018_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/rock018_lit_1k.jpg",
+        "textures/rock018_lit_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the limestone in the cabin's rock windows (src/engine/wellDescent.ts, drawRock)"
+      ],
+      "notes": "modified: the set's Color map with side lighting baked in from its NormalGL and AmbientOcclusion maps, because the ride's walls are unlit; the _512 map is the 1K map resized. Stands in for the rock type by look only: it is not a photograph of that rock"
+    },
+    {
+      "id": "Rock032",
+      "title": "Rock 032 (grey rock)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=Rock032",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; Rock032 downloaded from https://ambientcg.com/get?file=Rock032_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/rock032_lit_1k.jpg",
+        "textures/rock032_lit_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the granite basement in the cabin's rock windows (src/engine/wellDescent.ts, drawRock)"
+      ],
+      "notes": "modified: the set's Color map with side lighting baked in from its NormalGL and AmbientOcclusion maps, because the ride's walls are unlit; the _512 map is the 1K map resized. Stands in for the rock type by look only: it is not a photograph of that rock"
+    },
+    {
+      "id": "CorrugatedSteel003",
+      "title": "Corrugated Steel 003 (corrugated sheet)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=CorrugatedSteel003",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "ambientcg.com/license states every asset on the site is CC0 1.0 Universal, which allows any use, including commercial, without attribution; CorrugatedSteel003 downloaded from https://ambientcg.com/get?file=CorrugatedSteel003_1K-JPG.zip (checked 13 Dec 2026)",
+      "files": [
+        "textures/corrugatedsteel003_nor_gl_1k.jpg",
+        "textures/corrugatedsteel003_nor_gl_512.jpg",
+        "textures/corrugatedsteel003_arm_1k.jpg",
+        "textures/corrugatedsteel003_arm_512.jpg"
+      ],
+      "usedIn": [
+        "Descend the well: the cabin's wall panels (src/engine/wellDescent.ts, well_descent_plates)"
+      ],
+      "notes": "only the relief (OpenGL normal) and a packed occlusion (red) and roughness (green) map are used; the set's colour map (flaked paint) is not shipped and its metalness is not used; the _512 maps are the 1K maps resized"
     }
   ]
 }
