@@ -576,85 +576,153 @@
       "id": "petro-porosity",
       "tool": "petro_porosity",
       "name": "Porosity",
-      "status": "coming-soon",
       "position": [
-        66.5,
+        65.5,
         0,
         -26.4
       ],
       "rotationY": 180,
       "zone": "petrophysics",
-      "caption": "Coming soon: how much of a rock is pore space, and how logs and core measure it."
+      "caption": "Porosity: how much of a rock is pore space. Three packs of grains show that packing and sorting, not grain size, set the figure. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
     },
     {
       "id": "petro-permeability",
       "tool": "petro_permeability",
       "name": "Permeability",
-      "status": "coming-soon",
       "position": [
-        71.5,
+        69.9,
         0,
         -26.4
       ],
       "rotationY": 180,
       "zone": "petrophysics",
-      "caption": "Coming soon: how easily fluids flow through the pores, from Darcy's experiment to core plugs."
+      "caption": "Permeability: how easily fluid flows through a rock. Darcy's sand column, and two core plugs of very different pore throat size. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
     },
     {
       "id": "petro-saturation",
       "tool": "petro_saturation",
       "name": "Water saturation",
-      "status": "coming-soon",
       "position": [
-        76.5,
+        74.3,
         0,
         -26.4
       ],
       "rotationY": 180,
       "zone": "petrophysics",
-      "caption": "Coming soon: how much of the pore space holds water, and how much oil or gas."
+      "caption": "Water saturation: how much of the pore space holds water, and how Archie's equation finds it from resistivity. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
     },
     {
       "id": "petro-capillary",
       "tool": "petro_capillary",
       "name": "Capillary pressure",
-      "status": "coming-soon",
       "position": [
-        81.5,
+        78.7,
         0,
         -26.4
       ],
       "rotationY": 180,
       "zone": "petrophysics",
-      "caption": "Coming soon: why water clings to small pores, and how saturation changes with height above the free water level."
+      "caption": "Capillary pressure: why water climbs narrow tubes and clings to small pores, and why a reservoir has a transition zone. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
     },
     {
       "id": "petro-core",
       "tool": "petro_core",
       "name": "Core analysis",
-      "status": "coming-soon",
       "position": [
-        70.0,
+        82.6,
+        0,
+        -26.4
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "Core analysis: the rock itself, the plugs cut from it and the measurements that calibrate the logs. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
+    },
+    {
+      "id": "petro-clay",
+      "tool": "petro_clay",
+      "name": "Shale volume and clay volume",
+      "position": [
+        66.2,
         0,
         -38.0
       ],
       "rotationY": 0,
       "zone": "petrophysics",
-      "caption": "Coming soon: routine and special core analysis, and how core calibrates the logs."
+      "caption": "Shale volume and clay volume are not the same thing: shale is a rock, clay is a mineral in it. How each is found, and the three ways shale sits in a sand. Illustrative models.",
+      "effect": "showcase",
+      "scale": 1.3
+    },
+    {
+      "id": "petro-lithology",
+      "tool": "petro_lithology",
+      "name": "Lithology from logs",
+      "position": [
+        70.6,
+        0,
+        -38.0
+      ],
+      "rotationY": 0,
+      "zone": "petrophysics",
+      "caption": "Lithology from logs: sandstone, limestone and dolomite plot along different lines on the density-neutron crossplot. Model specimens; schematic chart.",
+      "effect": "showcase",
+      "scale": 1.3
+    },
+    {
+      "id": "petro-pickett",
+      "tool": "petro_pickett",
+      "name": "The Pickett plot",
+      "position": [
+        72.4,
+        0,
+        -32.62
+      ],
+      "rotationY": 180,
+      "zone": "petrophysics",
+      "caption": "The Pickett plot: resistivity against porosity on logarithmic scales, where Archie's equation becomes a family of straight lines. Illustrative.",
+      "effect": "showcase",
+      "scale": 1.3,
+      "dressing": "none"
+    },
+    {
+      "id": "petro-netpay",
+      "tool": "petro_netpay",
+      "name": "Net pay and cut-offs",
+      "position": [
+        72.4,
+        0,
+        -31.78
+      ],
+      "rotationY": 0,
+      "zone": "petrophysics",
+      "caption": "Net pay: from the gross interval to the thickness that stores hydrocarbons and can flow them, by applying cut-offs. Illustrative.",
+      "effect": "showcase",
+      "scale": 1.3,
+      "dressing": "none"
     },
     {
       "id": "petro-workflow",
       "tool": "petro_workflow",
       "name": "A petrophysical workflow",
-      "status": "coming-soon",
       "position": [
-        81.5,
+        81.0,
         0,
         -38.0
       ],
       "rotationY": 0,
       "zone": "petrophysics",
-      "caption": "Coming soon: from raw logs to a full interpretation, step by step."
+      "caption": "A petrophysical workflow in five steps, from checking the logs to net pay.",
+      "effect": "showcase",
+      "scale": 1.3
     },
     {
       "id": "ai-linear",
@@ -884,7 +952,6 @@
       "id": "geo-sedimentary",
       "tool": "geo_sedimentary",
       "name": "Sedimentary rocks",
-      "status": "coming-soon",
       "position": [
         66.22,
         0,
@@ -893,7 +960,8 @@
       "rotationY": -157.5,
       "zone": "geolabs",
       "dressing": "none",
-      "caption": "Coming soon: sandstone, shale and carbonate, how they form and why they hold oil, gas and water."
+      "caption": "Sedimentary rocks: sandstone, mudstone, limestone, conglomerate and coal, and how grain size names them. Model specimens.",
+      "effect": "showcase"
     },
     {
       "id": "geo-environments",
@@ -929,7 +997,6 @@
       "id": "geo-structure",
       "tool": "geo_structure",
       "name": "Structural geology",
-      "status": "coming-soon",
       "position": [
         59.37,
         0,
@@ -938,13 +1005,13 @@
       "rotationY": 20,
       "zone": "geolabs",
       "dressing": "none",
-      "caption": "Coming soon: folds, faults and traps, where hydrocarbons gather."
+      "caption": "Structural geology: an anticline with gas and oil trapped in its crest, and a normal fault. Illustrative models.",
+      "effect": "showcase"
     },
     {
       "id": "geo-stratigraphy",
       "tool": "geo_stratigraphy",
       "name": "Stratigraphy and correlation",
-      "status": "coming-soon",
       "position": [
         53.15,
         0,
@@ -953,13 +1020,13 @@
       "rotationY": 90,
       "zone": "geolabs",
       "dressing": "none",
-      "caption": "Coming soon: reading layers in time, and matching them from well to well."
+      "caption": "Stratigraphy and correlation: three wells through the same layers, tied by one marker bed. Illustrative models.",
+      "effect": "showcase"
     },
     {
       "id": "geo-carbonates",
       "tool": "geo_carbonates",
       "name": "Carbonates",
-      "status": "coming-soon",
       "position": [
         57.59,
         0,
@@ -968,7 +1035,8 @@
       "rotationY": 148,
       "zone": "geolabs",
       "dressing": "none",
-      "caption": "Coming soon: reefs, shells and lime mud, and their complex pores."
+      "caption": "Carbonates: rocks made by living things, and Dunham's way of naming their textures. Model specimens.",
+      "effect": "showcase"
     }
   ],
   "zones": [
@@ -1127,7 +1195,7 @@
     },
     {
       "id": "petrophysics",
-      "name": "Petrophysics hall · opening soon",
+      "name": "Petrophysics hall",
       "colour": "#c9a04a",
       "rect": [
         64.0,

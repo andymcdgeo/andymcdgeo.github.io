@@ -520,7 +520,8 @@
         "textures/paintedmetal012_arm_512.jpg"
       ],
       "usedIn": [
-        "Courtyard drilling rig: painted steel of the substructure, derrick, cabins, tanks and rails (src/engine/rigMaterials.ts, mat_rig_paint); the vertex colour gives each part its paint colour"
+        "Courtyard drilling rig: painted steel of the substructure, derrick, cabins, tanks and rails (src/engine/rigMaterials.ts, mat_rig_paint); the vertex colour gives each part its paint colour",
+        "Descend the well cabin in the courtyard: its orange frame and ribbed off-white panels (src/engine/wellDescent.ts)"
       ],
       "notes": "From the 1K-JPG set, downloaded 13 Dec 2026. Made here with PIL: paintedmetal012_tint_diff is the Color map divided by its median paint colour (so paint is white), with the chips and rust reduced to 22% and the remaining streaks and scuffs to 55%; paintedmetal012_arm packs full occlusion (red), the Roughness map compressed to 0.42-0.58 (green) and zero metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
     },
