@@ -508,6 +508,29 @@
         }
       ]
     },
+    "petro-interpret": {
+      "layout": "band",
+      "heading": "The interpretation console",
+      "points": [
+        "The logs are measurements; the answer is an interpretation",
+        "Four numbers the interpreter picks decide the oil in place",
+        "Small changes in Rw, m or n move the answer a long way"
+      ],
+      "sections": [
+        {
+          "title": "From curves to pay",
+          "text": "Gamma ray gives the shale volume. The density log and a matrix density give porosity. Archie's law turns porosity, deep resistivity and the water resistivity Rw into water saturation. Cut-offs on all three mark the pay."
+        },
+        {
+          "title": "What the sliders do",
+          "text": "A denser matrix raises the porosity read from the same density log. A higher Rw means less oil is needed to explain the same resistivity. Higher m or n both raise the water saturation."
+        },
+        {
+          "title": "Why it matters",
+          "text": "None of the four can be read straight from a log. They come from core, water samples and local knowledge, and each carries uncertainty that passes into the volumes."
+        }
+      ]
+    },
     "res-readlog": {
       "layout": "band",
       "heading": "Reading a resistivity log",

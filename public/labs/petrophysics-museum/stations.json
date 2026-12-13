@@ -710,6 +710,33 @@
       "dressing": "none"
     },
     {
+      "id": "petro-interpret",
+      "tool": "petro_interpret",
+      "name": "The interpretation console",
+      "position": [
+        79.0,
+        0,
+        -32.2
+      ],
+      "rotationY": 270,
+      "zone": "petrophysics",
+      "caption": "One well taken from raw logs to net pay on a wall-sized screen. Change the matrix density, Rw, m or n and watch every answer downstream move.",
+      "effect": "petro-interpret-exhibit",
+      "dressing": "none",
+      "trigger": {
+        "size": [
+          5.6,
+          2.5,
+          4.4
+        ],
+        "offset": [
+          0,
+          1.25,
+          1.6
+        ]
+      }
+    },
+    {
       "id": "petro-workflow",
       "tool": "petro_workflow",
       "name": "A petrophysical workflow",
