@@ -271,6 +271,30 @@
       "notes": "From the 1K-JPG set, downloaded 12 Dec 2026. Made here with PIL: metal009_soft_diff is the Color map at 50% contrast about its mean; metal009_010_arm packs Metal010's Roughness (red), Metal009's Roughness (green) and a full metalness (blue); the _512 files are the 1K maps resized (Lanczos) for the mobile tier."
     },
     {
+      "id": "MetalPlates008",
+      "title": "Metal Plates 008 (brushed steel panels)",
+      "type": "texture",
+      "source": "https://ambientcg.com/view?id=MetalPlates008",
+      "author": "Lennart Demes (ambientCG)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "\"Creative Commons CC0 license\" shown on https://ambientcg.com/view?id=MetalPlates008; ambientcg.com/license (CC0 1.0 Universal) allows any use, including commercial, without attribution (checked 13 Dec 2026)",
+      "files": [
+        "textures/metalplates008_diff_1k.jpg",
+        "textures/metalplates008_diff_512.jpg",
+        "textures/metalplates008_nor_gl_1k.jpg",
+        "textures/metalplates008_nor_gl_512.jpg",
+        "textures/metalplates008_arm_1k.jpg",
+        "textures/metalplates008_arm_512.jpg"
+      ],
+      "usedIn": [
+        "AI lab power core: casing plates, cage, plinth, coil and canisters, tinted by vertex colour (src/engine/aiLab.ts, mat_ai_core_casing)",
+        "AI lab walls (src/engine/aiLab.ts, mat_ai_wall)"
+      ],
+      "notes": "arm map packs full occlusion (red), the set's roughness (green) and its metalness (blue); the _512 maps are the 1K maps resized"
+    },
+    {
       "id": "Metal010",
       "title": "Metal 010 (brushed steel, worn)",
       "type": "texture",
