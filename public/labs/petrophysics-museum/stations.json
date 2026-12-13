@@ -652,30 +652,32 @@
       "tool": "petro_clay",
       "name": "Shale volume and clay volume",
       "position": [
-        66.2,
+        78.6,
         0,
-        -38.0
+        -32.62
       ],
-      "rotationY": 0,
+      "rotationY": 180,
       "zone": "petrophysics",
       "caption": "Shale volume and clay volume are not the same thing: shale is a rock, clay is a mineral in it. How each is found, and the three ways shale sits in a sand. Illustrative models.",
       "effect": "showcase",
-      "scale": 1.3
+      "scale": 1.3,
+      "dressing": "none"
     },
     {
       "id": "petro-lithology",
       "tool": "petro_lithology",
       "name": "Lithology from logs",
       "position": [
-        70.6,
+        78.6,
         0,
-        -38.0
+        -31.78
       ],
       "rotationY": 0,
       "zone": "petrophysics",
       "caption": "Lithology from logs: sandstone, limestone and dolomite plot along different lines on the density-neutron crossplot. Model specimens; schematic chart.",
       "effect": "showcase",
-      "scale": 1.3
+      "scale": 1.3,
+      "dressing": "none"
     },
     {
       "id": "petro-pickett",
@@ -714,11 +716,11 @@
       "tool": "petro_interpret",
       "name": "The interpretation console",
       "position": [
-        79.0,
+        68.9,
         0,
-        -32.2
+        -38.6
       ],
-      "rotationY": 270,
+      "rotationY": 0,
       "zone": "petrophysics",
       "caption": "One well taken from raw logs to net pay on a wall-sized screen. Change the matrix density, Rw, m or n and watch every answer downstream move.",
       "effect": "petro-interpret-exhibit",
