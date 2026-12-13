@@ -13,9 +13,13 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/white_plaster_02; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/white_plaster_02_diff_1k.jpg",
+        "textures/white_plaster_02_diff_512.jpg",
         "textures/white_plaster_02_soft_diff_1k.jpg",
+        "textures/white_plaster_02_soft_diff_512.jpg",
         "textures/white_plaster_02_nor_gl_1k.jpg",
-        "textures/white_plaster_02_arm_1k.jpg"
+        "textures/white_plaster_02_nor_gl_512.jpg",
+        "textures/white_plaster_02_arm_1k.jpg",
+        "textures/white_plaster_02_arm_512.jpg"
       ],
       "usedIn": [
         "Main hall ceiling: 7% of the diffuse map's variation in the painted panels (src/engine/ceilingPanels.ts)",
@@ -35,8 +39,11 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/painted_plaster_wall; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/painted_plaster_wall_diff_1k.jpg",
+        "textures/painted_plaster_wall_diff_512.jpg",
         "textures/painted_plaster_wall_nor_gl_1k.jpg",
-        "textures/painted_plaster_wall_arm_1k.jpg"
+        "textures/painted_plaster_wall_nor_gl_512.jpg",
+        "textures/painted_plaster_wall_arm_1k.jpg",
+        "textures/painted_plaster_wall_arm_512.jpg"
       ],
       "usedIn": [
         "Main hall walls (src/engine/hall.ts, mat_hall_wall)"
@@ -58,10 +65,14 @@
         "textures/oak_wood_planks_nor_gl_2k.jpg",
         "textures/oak_wood_planks_arm_2k.jpg",
         "textures/oak_wood_planks_diff_1k.jpg",
+        "textures/oak_wood_planks_diff_512.jpg",
         "textures/oak_wood_planks_nor_gl_1k.jpg",
+        "textures/oak_wood_planks_nor_gl_512.jpg",
         "textures/oak_wood_planks_arm_1k.jpg",
+        "textures/oak_wood_planks_arm_512.jpg",
         "textures/oak_wood_planks_defined_diff_2k.jpg",
-        "textures/oak_wood_planks_defined_diff_1k.jpg"
+        "textures/oak_wood_planks_defined_diff_1k.jpg",
+        "textures/oak_wood_planks_defined_diff_512.jpg"
       ],
       "usedIn": [
         "Main hall floor, also the east gallery, software history room and petrophysics hall floors (src/engine/hall.ts, mat_hall_floor); the centenary gallery floor at a darker tint (mat_cent_floor, the same maps)",
@@ -82,8 +93,11 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/dark_wood; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/dark_wood_diff_1k.jpg",
+        "textures/dark_wood_diff_512.jpg",
         "textures/dark_wood_nor_gl_1k.jpg",
-        "textures/dark_wood_arm_1k.jpg"
+        "textures/dark_wood_nor_gl_512.jpg",
+        "textures/dark_wood_arm_1k.jpg",
+        "textures/dark_wood_arm_512.jpg"
       ],
       "usedIn": [
         "Main hall skirting boards (src/engine/hall.ts, mat_hall_skirting)",
@@ -103,8 +117,11 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/oak_veneer_01; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/oak_veneer_01_diff_1k.jpg",
+        "textures/oak_veneer_01_diff_512.jpg",
         "textures/oak_veneer_01_nor_gl_1k.jpg",
-        "textures/oak_veneer_01_arm_1k.jpg"
+        "textures/oak_veneer_01_nor_gl_512.jpg",
+        "textures/oak_veneer_01_arm_1k.jpg",
+        "textures/oak_veneer_01_arm_512.jpg"
       ],
       "usedIn": [
         "Doors and door frames (src/engine/hall.ts, mat_hall_door, mat_hall_trim)",
@@ -126,9 +143,13 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/grey_plaster; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/grey_plaster_diff_1k.jpg",
+        "textures/grey_plaster_diff_512.jpg",
         "textures/grey_plaster_neutral_diff_1k.jpg",
+        "textures/grey_plaster_neutral_diff_512.jpg",
         "textures/grey_plaster_nor_gl_1k.jpg",
-        "textures/grey_plaster_arm_1k.jpg"
+        "textures/grey_plaster_nor_gl_512.jpg",
+        "textures/grey_plaster_arm_1k.jpg",
+        "textures/grey_plaster_arm_512.jpg"
       ],
       "usedIn": [
         "Painted walls and ceilings of the side rooms (src/engine/hall.ts, painted())",
@@ -149,9 +170,13 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/smooth_concrete_floor; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/smooth_concrete_floor_diff_1k.jpg",
+        "textures/smooth_concrete_floor_diff_512.jpg",
         "textures/smooth_concrete_floor_grey_diff_1k.jpg",
+        "textures/smooth_concrete_floor_grey_diff_512.jpg",
         "textures/smooth_concrete_floor_nor_gl_1k.jpg",
-        "textures/smooth_concrete_floor_arm_1k.jpg"
+        "textures/smooth_concrete_floor_nor_gl_512.jpg",
+        "textures/smooth_concrete_floor_arm_1k.jpg",
+        "textures/smooth_concrete_floor_arm_512.jpg"
       ],
       "usedIn": [
         "Grand hall and geology hall floors; grey-box hall floor (src/engine/hall.ts)"
@@ -170,8 +195,11 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/sandstone_blocks_08; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/sandstone_blocks_08_diff_1k.jpg",
+        "textures/sandstone_blocks_08_diff_512.jpg",
         "textures/sandstone_blocks_08_nor_gl_1k.jpg",
-        "textures/sandstone_blocks_08_arm_1k.jpg"
+        "textures/sandstone_blocks_08_nor_gl_512.jpg",
+        "textures/sandstone_blocks_08_arm_1k.jpg",
+        "textures/sandstone_blocks_08_arm_512.jpg"
       ],
       "usedIn": [
         "Grand hall walls (src/engine/hall.ts, mat_grand_wall); the geology rotunda's pilasters, entablature and clerestory drum (the same material)"
@@ -190,8 +218,11 @@
       "licenceVerified": "CC0 1.0 shown on https://polyhaven.com/a/laminate_floor_02; polyhaven.com/license allows any use, including commercial (checked 12 Dec 2026)",
       "files": [
         "textures/laminate_floor_02_diff_1k.jpg",
+        "textures/laminate_floor_02_diff_512.jpg",
         "textures/laminate_floor_02_nor_gl_1k.jpg",
-        "textures/laminate_floor_02_arm_1k.jpg"
+        "textures/laminate_floor_02_nor_gl_512.jpg",
+        "textures/laminate_floor_02_arm_1k.jpg",
+        "textures/laminate_floor_02_arm_512.jpg"
       ],
       "usedIn": [],
       "notes": "The main hall floor until 12 Dec 2026, replaced by oak_wood_planks; no longer used and can be removed. Downloaded 29 Nov 2026."
@@ -413,10 +444,13 @@
       "licenceVerified": "CC0 1.0: Poly Haven publishes every asset under CC0 (polyhaven.com/license allows any use, including commercial); asset and author from the Poly Haven API (checked 12 Dec 2026)",
       "files": [
         "textures/floor_tiles_02_diff_1k.jpg",
+        "textures/floor_tiles_02_diff_512.jpg",
         "textures/floor_tiles_02_diff_2k.jpg",
         "textures/floor_tiles_02_nor_gl_1k.jpg",
+        "textures/floor_tiles_02_nor_gl_512.jpg",
         "textures/floor_tiles_02_nor_gl_2k.jpg",
         "textures/floor_tiles_02_arm_1k.jpg",
+        "textures/floor_tiles_02_arm_512.jpg",
         "textures/floor_tiles_02_arm_2k.jpg"
       ],
       "usedIn": [
