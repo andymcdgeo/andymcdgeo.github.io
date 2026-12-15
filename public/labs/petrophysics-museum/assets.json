@@ -686,6 +686,42 @@
         "Descend the well: the cabin's wall panels (src/engine/wellDescent.ts, well_descent_plates)"
       ],
       "notes": "only the relief (OpenGL normal) and a packed occlusion (red) and roughness (green) map are used; the set's colour map (flaked paint) is not shipped and its metalness is not used; the _512 maps are the 1K maps resized"
+    },
+    {
+      "id": "mammoth_smithsonian",
+      "title": "Mammuthus primigenius (Blumbach), mounted woolly mammoth skeleton (3D scan)",
+      "type": "model",
+      "source": "https://sketchfab.com/3d-models/mammuthus-primigenius-blumbach-229976b3db4646b39c44e57a7e3d8744",
+      "author": "Smithsonian Institution (National Museum of Natural History, Department of Paleobiology)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "15 Dec 2026, in the Smithsonian's own Open Access API: record edanmdm:nmnhpaleobiology_3447777 marks this exact 3D package (341c96cd-f967-4540-8ed1-d3fc56d31f12) as usage access 'CC0', and the record's metadata too (https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhpaleobiology_3447777). The Smithsonian's Sketchfab listing also gives CC0. The package's Voyager document still carries a generic 'All rights reserved' line, taken to be the viewer's boilerplate. CC0 covers copyright only: credit the source, use no Smithsonian logo and imply no endorsement.",
+      "files": [
+        "models/giants_mammoth.glb"
+      ],
+      "usedIn": [
+        "Gallery of the giants: the mammoth on the first plinth (src/engine/giantsGallery.ts)"
+      ],
+      "notes": "Downloaded 14 Dec 2026 from the Smithsonian 3D API (3d-api.si.edu/content/document/3d_package:341c96cd-f967-4540-8ed1-d3fc56d31f12, file woolly-mammoth-150k-1024-low.glb, 986 KB). Modified: Draco compression removed, welded and simplified with glTF-Transform 4.5.1 (simplify ratio 0.55, error 0.0004), positions quantised. About 97,000 triangles, normal and occlusion maps at 1024; no colour map, so the bone colour is set in code. The Sketchfab listing and this package are assumed to be the same scan; not compared."
+    },
+    {
+      "id": "triceratops_smithsonian",
+      "title": "Triceratops horridus Marsh, 1889, skeleton (3D scan)",
+      "type": "model",
+      "source": "https://sketchfab.com/3d-models/triceratops-horridus-marsh-e9c507f179ed4455aac3b208c9e6c973",
+      "author": "Smithsonian Institution (National Museum of Natural History, Department of Paleobiology)",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUse": true,
+      "licenceVerified": "15 Dec 2026, in the Smithsonian's own Open Access API: record edanmdm:nmnhpaleobiology_3572783 marks this exact 3D package (d8c623be-4ebc-11ea-b77f-2e728ce88125) as usage access 'CC0', and the record's metadata too (https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhpaleobiology_3572783). The Smithsonian's Sketchfab listing also gives CC0. The package's Voyager document still carries a generic 'All rights reserved' line, taken to be the viewer's boilerplate. CC0 covers copyright only: credit the source, use no Smithsonian logo and imply no endorsement.",
+      "files": [
+        "models/giants_triceratops.glb"
+      ],
+      "usedIn": [
+        "Gallery of the giants: the Triceratops on the second plinth (src/engine/giantsGallery.ts)"
+      ],
+      "notes": "Downloaded 14 Dec 2026 from the Smithsonian 3D API (3d-api.si.edu/content/document/3d_package:d8c623be-4ebc-11ea-b77f-2e728ce88125, file Triceratops_20M-150k-1024-low.glb, 1.34 MB). Modified: Draco compression removed, welded and simplified with glTF-Transform 4.5.1 (simplify ratio 0.55, error 0.0004), positions quantised. About 105,000 triangles, colour, normal and occlusion maps at 1024."
     }
   ]
 }
